@@ -6,7 +6,7 @@ Tienda en Alma Orders: <https://almaorders.com.ar/tienda/mi-pastelerita>
 
 ## Qué incluye
 
-- **Landing completa**: aviso superior, navegación (con menú móvil), hero con carrusel de 3 imágenes, categorías, destacados, oferta, "Sobre Mi Pastelerita", reseñas/Instagram, mapa con la dirección, bloque de Alma Orders y pie de página.
+- **Landing completa**: aviso superior, navegación (con menú móvil), hero con carrusel de 3 imágenes, categorías, "Cómo pedir en 3 pasos", destacados, oferta, "Sobre Mi Pastelerita", reseñas de Google con foto y nombre, enlaces a Google Maps e Instagram, mapa con la dirección, preguntas frecuentes, bloque de Alma Orders y pie de página.
 - **Catálogo real**: los 38 productos se toman de la tienda pública de Alma Orders. Cada tarjeta muestra la foto, la categoría, la descripción y el botón **Pedir en Alma Orders**, que abre la ficha del producto en `almaorders.com.ar/producto/<id>`. No se muestran precios.
 - **Ubicación**: mapa de Google con la dirección (Av. Juan B. Alberdi 302, San Rafael), horarios, WhatsApp y botón **Cómo llegar**.
 - **Categorías que filtran de verdad**: Tortas, Alfajores, Facturas, Budines, Panes, Café, Masas secas y Postres. Al tocar una, se filtra la grilla.
@@ -29,7 +29,7 @@ public/
   app.js              Lógica: catálogo, filtros, buscador, favoritos, carrusel, horario
   styles.css          CSS compilado de Tailwind (generado, no editar a mano)
   data/catalog.json   Respaldo estático del catálogo para el navegador
-  images/             Logo, banner, heroes y fotos de los productos
+  images/             Logo, banner, heroes, fotos de los productos y de las reseñas (images/reviews/)
   robots.txt          Permite indexar el sitio y apunta al sitemap
   sitemap.xml         Lista las direcciones del sitio (una sola página)
   googleac9da7abffec2857.html  Archivo de verificación de Google Search Console (no borrar)

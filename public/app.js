@@ -332,6 +332,8 @@
       if (nosotrosHours) nosotrosHours.textContent = hoursText;
       const mapHours = $('#map-hours');
       if (mapHours) mapHours.textContent = hoursText;
+      const faqHours = $('#faq-hours');
+      if (faqHours) faqHours.textContent = hoursText;
 
       const status = computeOpenStatus(schedule);
       const statusText = $('#open-status-text');

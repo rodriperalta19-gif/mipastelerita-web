@@ -53,6 +53,46 @@
   }
   </script>
 
+  <!-- Preguntas frecuentes para Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Dónde están ubicados?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Estamos en Av. Juan B. Alberdi 302, San Rafael, Mendoza. En la sección Ubicación del sitio tenés el mapa y el botón Cómo llegar." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuáles son los horarios de atención?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Lunes cerrado. Martes a sábado de 06:00 a 22:00. Domingo de 06:00 a 21:00." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo hago mi pedido?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Todos los pedidos se hacen online por Alma Orders. Podés elegir los productos en esta página y tocar Pedir en Alma Orders, o entrar a la tienda completa desde el botón principal." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo elegir envío a domicilio o retiro en el local?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sí. Al hacer el pedido en Alma Orders elegís envío a domicilio o retiro en el local." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Dónde veo los precios y las ofertas?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Los precios, las ofertas vigentes y el total se muestran en Alma Orders al hacer el pedido. En esta página ves el catálogo y el porcentaje de descuento de cada producto." }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo funcionan los favoritos?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Tocá el corazón en cualquier producto y se guarda en este dispositivo. El corazón de arriba te muestra cuántos tenés y filtra la grilla para ver solo tus favoritos." }
+      }
+    ]
+  }
+  </script>
+
   <!-- Google Search Console: cuando Google dé el código, sacar los comentarios y pegar el código -->
   <!-- <meta name="google-site-verification" content="PEGAR-ACA-EL-CODIGO-DE-GOOGLE"> -->
 
@@ -251,6 +291,45 @@
         </div>
       </section>
 
+      <!-- Cómo pedir en 3 pasos -->
+      <section id="como-pedir" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-6 sm:p-8 lg:p-10">
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
+            <div>
+              <p class="font-mono text-mono-sm text-light-secondary mb-1.5">Pedidos online</p>
+              <h2 class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface">Cómo pedir en 3 pasos</h2>
+            </div>
+            <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="btn-sheen inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+              <span>Pedir en Alma Orders</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+          <ol class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <li class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 p-5 sm:p-6 flex items-start gap-4">
+              <span class="font-display text-display-md-mobile text-light-secondary leading-none" aria-hidden="true">1</span>
+              <div>
+                <h3 class="font-title text-title-lg font-bold text-light-on-surface mb-1">Elegí lo que quieras</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Explorá esta página o entrá a Alma Orders para ver el catálogo completo, con fotos y categorías.</p>
+              </div>
+            </li>
+            <li class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 p-5 sm:p-6 flex items-start gap-4">
+              <span class="font-display text-display-md-mobile text-light-secondary leading-none" aria-hidden="true">2</span>
+              <div>
+                <h3 class="font-title text-title-lg font-bold text-light-on-surface mb-1">Armá tu pedido</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Agregá tus tortas, facturas o café favoritos y elegí envío a domicilio o retiro en el local.</p>
+              </div>
+            </li>
+            <li class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 p-5 sm:p-6 flex items-start gap-4">
+              <span class="font-display text-display-md-mobile text-light-secondary leading-none" aria-hidden="true">3</span>
+              <div>
+                <h3 class="font-title text-title-lg font-bold text-light-on-surface mb-1">Recibilo o retiralo</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Preparamos todo fresco y te lo llevamos a domicilio o lo tenés listo para retirar en el local.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
       <!-- Nuestros Favoritos -->
       <section id="favoritos" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
         <div class="flex flex-wrap items-center gap-x-3 gap-y-3 sm:gap-x-4 lg:gap-x-6 mb-4">
@@ -346,8 +425,92 @@
         </div>
       </section>
 
-      <!-- Comunidad: Google Maps Reviews & Instagram -->
+      <!-- Comunidad: Reseñas de Google, Google Maps e Instagram -->
       <section id="comunidad" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="flex items-center gap-3 sm:gap-6 mb-10">
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+          <h2 class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center shrink-0">
+            Reseñas de Nuestros Clientes
+          </h2>
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-5">
+          <figure class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:shadow-md">
+            <div class="flex items-center justify-between gap-3">
+              <span class="flex items-center gap-0.5 text-gold-accent" role="img" aria-label="5 de 5 estrellas">
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              </span>
+              <span class="font-mono text-mono-sm text-light-outline" aria-hidden="true">Google</span>
+            </div>
+            <blockquote class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              “Muy rico todo, recomiendo la merienda libre, hay mucha variedad”
+            </blockquote>
+            <figcaption class="mt-auto flex items-center gap-3 pt-1">
+              <img src="/images/reviews/yael-seton.png" alt="Foto de Yael Settón" loading="lazy" decoding="async" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant">
+              <div>
+                <p class="font-title text-title-md font-bold text-light-on-surface">Yael Settón</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Reseña de Google</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:shadow-md">
+            <div class="flex items-center justify-between gap-3">
+              <span class="flex items-center gap-0.5 text-gold-accent" role="img" aria-label="5 de 5 estrellas">
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              </span>
+              <span class="font-mono text-mono-sm text-light-outline" aria-hidden="true">Google</span>
+            </div>
+            <blockquote class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              “Excelente lugar. La variedades tremenda y la calidad es sublime. Recomendadisimo”
+            </blockquote>
+            <figcaption class="mt-auto flex items-center gap-3 pt-1">
+              <img src="/images/reviews/lucas-cuevas.png" alt="Foto de Lucas Cuevas" loading="lazy" decoding="async" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant">
+              <div>
+                <p class="font-title text-title-md font-bold text-light-on-surface">Lucas Cuevas</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Reseña de Google</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex flex-col gap-4 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:shadow-md">
+            <div class="flex items-center justify-between gap-3">
+              <span class="flex items-center gap-0.5 text-gold-accent" role="img" aria-label="5 de 5 estrellas">
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+              </span>
+              <span class="font-mono text-mono-sm text-light-outline" aria-hidden="true">Google</span>
+            </div>
+            <blockquote class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              “Muy buena la atención y la calidad de los productos, muy rico todo . Volveremos ☕️🤗”
+            </blockquote>
+            <figcaption class="mt-auto flex items-center gap-3 pt-1">
+              <img src="/images/reviews/majo-pereyra.png" alt="Foto de Majo Pereyra" loading="lazy" decoding="async" class="w-11 h-11 rounded-full object-cover border border-light-outline-variant">
+              <div>
+                <p class="font-title text-title-md font-bold text-light-on-surface">Majo Pereyra</p>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Reseña de Google</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+
+        <p class="text-center font-label text-label-sm text-light-on-surface-variant mb-6">
+          Reseñas reales publicadas en Google ·
+          <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="underline decoration-light-secondary underline-offset-4 hover:text-light-primary transition-colors">Ver todas en Google Maps</a>
+        </p>
+
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <!-- Google Maps Review Card -->
           <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex items-center justify-between gap-4 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-light-primary hover:shadow-md">
@@ -442,6 +605,79 @@
         </div>
       </section>
 
+      <!-- Preguntas Frecuentes -->
+      <section id="preguntas-frecuentes" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="flex items-center gap-3 sm:gap-6 mb-10">
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+          <h2 class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center shrink-0">
+            Preguntas Frecuentes
+          </h2>
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto flex flex-col gap-3">
+          <details class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 font-title text-title-md text-light-on-surface [&::-webkit-details-marker]:hidden">
+              <span>¿Dónde están ubicados?</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
+              Estamos en Av. Juan B. Alberdi 302, San Rafael, Mendoza. En la sección <a href="#ubicacion" class="underline decoration-light-secondary underline-offset-4 hover:text-light-primary transition-colors">Ubicación</a> tenés el mapa y el botón “Cómo llegar”.
+            </p>
+          </details>
+
+          <details class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 font-title text-title-md text-light-on-surface [&::-webkit-details-marker]:hidden">
+              <span>¿Cuáles son los horarios de atención?</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
+              <span id="faq-hours">Consultá los horarios actualizados en la sección Ubicación.</span>
+            </p>
+          </details>
+
+          <details class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 font-title text-title-md text-light-on-surface [&::-webkit-details-marker]:hidden">
+              <span>¿Cómo hago mi pedido?</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
+              Todos los pedidos se hacen online por Alma Orders. Podés elegir los productos en esta página y tocar “Pedir en Alma Orders”, o entrar a la tienda completa desde el botón principal.
+            </p>
+          </details>
+
+          <details class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 font-title text-title-md text-light-on-surface [&::-webkit-details-marker]:hidden">
+              <span>¿Puedo elegir envío a domicilio o retiro en el local?</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
+              Sí. Al hacer el pedido en Alma Orders elegís envío a domicilio o retiro en el local.
+            </p>
+          </details>
+
+          <details class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 font-title text-title-md text-light-on-surface [&::-webkit-details-marker]:hidden">
+              <span>¿Dónde veo los precios y las ofertas?</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
+              Los precios, las ofertas vigentes y el total se muestran en Alma Orders al hacer el pedido. En esta página ves el catálogo y el porcentaje de descuento de cada producto.
+            </p>
+          </details>
+
+          <details class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none px-5 py-4 font-title text-title-md text-light-on-surface [&::-webkit-details-marker]:hidden">
+              <span>¿Cómo funcionan los favoritos?</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
+            </summary>
+            <p class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
+              Tocá el corazón en cualquier producto y se guarda en este dispositivo. El corazón de arriba te muestra cuántos tenés y filtra la grilla para ver solo tus favoritos.
+            </p>
+          </details>
+        </div>
+      </section>
+
       <!-- Pedidos Online: Alma Orders -->
       <section id="alma-orders" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-16 reveal-on-scroll">
         <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-8 lg:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
@@ -507,6 +743,8 @@
               <li><a href="#nosotros" class="hover:text-light-on-primary transition-colors">Nosotros</a></li>
               <li><a href="#comunidad" class="hover:text-light-on-primary transition-colors">Reseñas</a></li>
               <li><a href="#ubicacion" class="hover:text-light-on-primary transition-colors">Ubicación</a></li>
+              <li><a href="#como-pedir" class="hover:text-light-on-primary transition-colors">Cómo pedir</a></li>
+              <li><a href="#preguntas-frecuentes" class="hover:text-light-on-primary transition-colors">Preguntas frecuentes</a></li>
             </ul>
           </div>
 
