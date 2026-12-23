@@ -9,12 +9,63 @@
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Dirección oficial del sitio (evita que Google lo tome como duplicado) -->
+  <link rel="canonical" href="https://www.mipastelerita.com.ar/">
+
+  <!-- Vista previa al compartir el link (WhatsApp, Instagram, etc.) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
-  <meta property="og:site_name" content="Mi Pastelerita">
-  <meta property="og:title" content="Mi Pastelerita — Bakery &amp; Coffee">
+  <meta property="og:site_name" content="Mi Pastelerita Bakery &amp; Coffee">
+  <meta property="og:title" content="Mi Pastelerita Bakery &amp; Coffee — Pastelería artesanal y café en San Rafael, Mendoza">
   <meta property="og:description" content="Tortas artesanales, pastelería fina y café de especialidad en San Rafael, Mendoza. Pedí online en Alma Orders.">
-  <meta property="og:image" content="/images/hero-1.jpg">
+  <meta property="og:url" content="https://www.mipastelerita.com.ar/">
+  <meta property="og:image" content="https://www.mipastelerita.com.ar/images/hero-1.jpg">
+
+  <!-- Datos del negocio para Google (nombre, dirección, horarios, teléfono) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "@id": "https://www.mipastelerita.com.ar/#negocio",
+    "name": "Mi Pastelerita Bakery & Coffee",
+    "description": "Pastelería artesanal y café de especialidad en San Rafael, Mendoza. Tortas, tartas, alfajores, facturas, budines, panes y masas secas. Pedí online por Alma Orders.",
+    "url": "https://www.mipastelerita.com.ar/",
+    "logo": "https://www.mipastelerita.com.ar/images/logo.png",
+    "image": "https://www.mipastelerita.com.ar/images/banner.jpg",
+    "telephone": "+54 9 3402 48-7690",
+    "servesCuisine": "Pastelería artesanal y café de especialidad",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Juan B. Alberdi 302",
+      "addressLocality": "San Rafael",
+      "addressRegion": "Mendoza",
+      "addressCountry": "AR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -34.6274469, "longitude": -68.3312025 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "06:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "06:00", "closes": "21:00" }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/mipastelerita.sr/",
+      "https://almaorders.com.ar/tienda/mi-pastelerita"
+    ]
+  }
+  </script>
+
+  <!-- Google Search Console: cuando Google dé el código, sacar los comentarios y pegar el código -->
+  <!-- <meta name="google-site-verification" content="PEGAR-ACA-EL-CODIGO-DE-GOOGLE"> -->
+
+  <!-- Google Analytics: cuando tengas el ID (G-...), sacar los comentarios y reemplazar las dos veces G-XXXXXXXXXX -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&amp;family=Alata&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
@@ -497,6 +548,9 @@
         <div class="pt-6 text-center">
           <p class="font-label text-label-sm text-light-on-primary/70">
             © 2026 Mi Pastelerita Bakery &amp; Coffee. Todos los derechos reservados.
+          </p>
+          <p class="mt-1 font-label text-label-sm text-light-on-primary/70">
+            Usamos cookies para medir las visitas al sitio.
           </p>
         </div>
       </div>

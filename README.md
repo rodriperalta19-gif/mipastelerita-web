@@ -30,7 +30,8 @@ public/
   styles.css          CSS compilado de Tailwind (generado, no editar a mano)
   data/catalog.json   Respaldo estático del catálogo para el navegador
   images/             Logo, banner, heroes y fotos de los productos
-  robots.txt
+  robots.txt          Permite indexar el sitio y apunta al sitemap
+  sitemap.xml         Lista las direcciones del sitio (una sola página)
 src/app.css           Tailwind + estilos propios (fuente de public/styles.css)
 tailwind.config.js    Tokens del diseño original (colores, tipografías, radios, tiempos)
 scripts/
@@ -73,7 +74,7 @@ Los datos que no vienen de Alma Orders (teléfono, WhatsApp, Instagram, link de 
 
 ## Publicar cambios
 
-- Sitio publicado: https://mipastelerita-web.vercel.app
+- Sitio publicado: https://www.mipastelerita.com.ar/ (el dominio sin `www` redirige a `www`)
 - Repositorio: https://github.com/rodriperalta19-gif/mipastelerita-web
 
 El repositorio está conectado a Vercel. Cada `git push` a `main` vuelve a publicar el sitio solo.
@@ -86,6 +87,19 @@ git push
 
 ## Vercel
 
-El proyecto en Vercel se llama `mipastelerita-web`. Vercel lee `vercel.json`: comando de build `npm run build`, salida `public`, framework **Other**. El dominio de producción es https://mipastelerita-web.vercel.app.
+El proyecto en Vercel se llama `mipastelerita-web`. Vercel lee `vercel.json`: comando de build `npm run build`, salida `public`, framework **Other**. El dominio de producción es https://www.mipastelerita.com.ar/ (los nameservers del dominio apuntan a Vercel).
 
-Para conectar un dominio propio: en Vercel, **Settings → Domains → Add**, cargá el dominio y seguí las instrucciones de DNS que muestra Vercel.
+## Google (Search Console y Analytics)
+
+El sitio ya tiene lo que no depende de las cuentas de Google:
+
+- `public/robots.txt` con el sitemap.
+- `public/sitemap.xml` con la dirección oficial `https://www.mipastelerita.com.ar/`.
+- En `public/index.html`: dirección oficial (`canonical`), vista previa al compartir (`og:` con URL e imagen absolutas), datos del negocio para Google (`JSON-LD` con dirección, teléfono, horarios, coordenadas, Instagram y Alma Orders) y aviso de cookies en el pie.
+
+Falta cargar dos datos que dependen de las cuentas de Google:
+
+- **Verificación de Search Console:** Google da un archivo HTML (`google....html`) o un código `<meta>`. Si es archivo, va en `public/`. Si es etiqueta, se descomenta la línea `google-site-verification` en el `<head>` y se pega el código.
+- **Google Analytics:** se descomenta el bloque de `gtag.js` en el `<head>` y se reemplazan las dos veces `G-XXXXXXXXXX` por el ID real (`G-...`).
+
+Datos del negocio usados: Mi Pastelerita Bakery & Coffee, Av. Juan B. Alberdi 302, San Rafael, Mendoza; teléfono/WhatsApp +54 9 3402 48-7690; horarios según Alma Orders (martes a sábado 06:00–22:00, domingo 06:00–21:00, lunes cerrado); coordenadas -34.6274469, -68.3312025.
