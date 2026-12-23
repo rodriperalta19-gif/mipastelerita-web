@@ -1,0 +1,20 @@
+{
+  "name": "mipastelerita-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio oficial de Mi Pastelerita Bakery & Coffee (San Rafael, Mendoza): landing con catálogo real de Alma Orders y pedidos online.",
+  "scripts": {
+    "build": "tailwindcss -i ./src/app.css -o ./public/styles.css --minify",
+    "dev": "node scripts/dev-server.mjs",
+    "dev:css": "tailwindcss -i ./src/app.css -o ./public/styles.css --watch",
+    "start": "node scripts/dev-server.mjs",
+    "sync": "node scripts/sync-catalog.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

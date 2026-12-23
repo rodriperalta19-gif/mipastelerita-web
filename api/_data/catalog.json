@@ -1,0 +1,709 @@
+{
+  "store": {
+    "id": "c4d34898-da89-41b2-ab44-3e370d813e3a",
+    "name": "Mi Pastelerita",
+    "url": "https://almaorders.com.ar/tienda/mi-pastelerita",
+    "description": "Mi Pastelerita Bakery & Coffee es un comercio gastronómico en San Rafael que combina panadería, pastelería artesanal y cafetería de especialidad en un mismo espacio con atención las 24 horas.",
+    "phone": "+54 9 3402 48-7690",
+    "whatsapp": "5493402487690",
+    "logo": "/images/logo.png",
+    "banner": "/images/banner.jpg",
+    "openHoursText": "Lunes: cerrado | Martes: 06:00-22:00 | Miércoles: 06:00-22:00 | Jueves: 06:00-22:00 | Viernes: 06:00-22:00 | Sábado: 06:00-22:00 | Domingo: 06:00-21:00",
+    "schedule": {
+      "lun": {
+        "closed": true,
+        "slots": []
+      },
+      "mar": {
+        "closed": false,
+        "slots": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      "mie": {
+        "closed": false,
+        "slots": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      "jue": {
+        "closed": false,
+        "slots": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      "vie": {
+        "closed": false,
+        "slots": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      "sab": {
+        "closed": false,
+        "slots": [
+          {
+            "open": "06:00",
+            "close": "22:00"
+          }
+        ]
+      },
+      "dom": {
+        "closed": false,
+        "slots": [
+          {
+            "open": "06:00",
+            "close": "21:00"
+          }
+        ]
+      }
+    },
+    "instagram": "mipastelerita.sr",
+    "instagramUrl": "https://www.instagram.com/mipastelerita.sr/",
+    "mapsUrl": "https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu"
+  },
+  "groups": [
+    {
+      "id": "tortas",
+      "label": "Tortas",
+      "image": "/images/products/4f74bfc3-7544-4fe9-bfe3-b48d39947af8.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/4f74bfc3-7544-4fe9-bfe3-b48d39947af8/0000_7b11ab0f-6852-4a1a-bcc5-3b75ae9b61f2.jpg",
+      "count": 18
+    },
+    {
+      "id": "alfajores",
+      "label": "Alfajores",
+      "image": "/images/products/0eb8b9b3-d948-407d-821e-e7d51d77e505.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/0eb8b9b3-d948-407d-821e-e7d51d77e505/0000_2f083281-1070-451f-9abb-d74e4bac8933.jpg",
+      "count": 5
+    },
+    {
+      "id": "facturas",
+      "label": "Facturas",
+      "image": "/images/products/d3079581-d6e9-49ea-8c0a-2d709619f5a9.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/d3079581-d6e9-49ea-8c0a-2d709619f5a9/0000_3b1fa4ed-913a-4a6d-baf8-fad89d9d53f4.jpg",
+      "count": 1
+    },
+    {
+      "id": "budines",
+      "label": "Budines",
+      "image": "/images/products/673f3614-ba99-4051-8739-565200e953c7.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/673f3614-ba99-4051-8739-565200e953c7/0000_33b4301e-2155-451b-8fc5-73b35958d496.jpg",
+      "count": 8
+    },
+    {
+      "id": "panes",
+      "label": "Panes",
+      "image": "/images/products/45d76185-42e8-4260-9cba-4d6f02705d2f.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/45d76185-42e8-4260-9cba-4d6f02705d2f/0000_c6106e96-dd57-49d7-a13c-969692f37436.jpg",
+      "count": 1
+    },
+    {
+      "id": "cafe",
+      "label": "Café",
+      "image": "/images/products/490e9878-9d1f-499d-b136-89a6ea2b2811.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/490e9878-9d1f-499d-b136-89a6ea2b2811/0000_ec9f26f4-b5bc-4cb6-9b09-0c1b7d457318.jpg",
+      "count": 1
+    },
+    {
+      "id": "masas",
+      "label": "Masas secas",
+      "image": "/images/products/50c7efe2-4bb4-4678-90b8-94e629f2d218.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/50c7efe2-4bb4-4678-90b8-94e629f2d218/0000_72b75a5f-3073-4edf-bb77-57b34845a21a.jpg",
+      "count": 2
+    },
+    {
+      "id": "postres",
+      "label": "Postres",
+      "image": "/images/products/a236bec1-6b26-4281-bfb3-9e69730bfa22.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/a236bec1-6b26-4281-bfb3-9e69730bfa22/0000_77753ff1-c649-458a-9b42-e70d7e56994d.jpg",
+      "count": 2
+    }
+  ],
+  "products": [
+    {
+      "id": "137ae3da-ac38-4b96-aff8-03da94ef4e9f",
+      "name": "Tarta de ricota con frutos rojos",
+      "description": "Tarta de ricota con frutos rojos. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": 14800,
+      "discountPct": 5,
+      "image": "/images/products/137ae3da-ac38-4b96-aff8-03da94ef4e9f.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/137ae3da-ac38-4b96-aff8-03da94ef4e9f/0000_f5b2129a-0abb-4e72-850e-dc07ca4d5cf5.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/137ae3da-ac38-4b96-aff8-03da94ef4e9f",
+      "featured": true
+    },
+    {
+      "id": "b2f58bee-b936-4841-bf42-08f9d7c1bced",
+      "name": "Tarta toffi",
+      "description": "Tarta de toffi con dulce de leche y crema. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/b2f58bee-b936-4841-bf42-08f9d7c1bced.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/b2f58bee-b936-4841-bf42-08f9d7c1bced/0000_a231dcf2-8e17-4e3e-ab9d-fff363516696.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/b2f58bee-b936-4841-bf42-08f9d7c1bced",
+      "featured": false
+    },
+    {
+      "id": "60222337-32f1-4413-a46e-1faeaead3ee4",
+      "name": "Lemon pie",
+      "description": "Lemon pie con crema de limón y merengue. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 15000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/60222337-32f1-4413-a46e-1faeaead3ee4.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/60222337-32f1-4413-a46e-1faeaead3ee4/0000_e62359a8-5f27-49b6-a988-e8337bc6d7b2.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/60222337-32f1-4413-a46e-1faeaead3ee4",
+      "featured": false
+    },
+    {
+      "id": "20d288c7-7cad-4ae8-96c8-26fb9b08444c",
+      "name": "Alfajor blanco",
+      "description": "Alfajor bañado en chocolate blanco. Venta por unidad.",
+      "category": "Alfajores Artesanales",
+      "categorySlug": "alfajores-artesanales",
+      "group": "alfajores",
+      "price": 3500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/20d288c7-7cad-4ae8-96c8-26fb9b08444c.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/20d288c7-7cad-4ae8-96c8-26fb9b08444c/0000_2f9c65ec-dab7-4d70-a5fe-8981c6e43094.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/20d288c7-7cad-4ae8-96c8-26fb9b08444c",
+      "featured": false
+    },
+    {
+      "id": "d3079581-d6e9-49ea-8c0a-2d709619f5a9",
+      "name": "Facturas",
+      "description": "Facturas de manteca recién horneadas. Elegí la cantidad: unidad, media docena o docena.",
+      "category": "Facturas y Medialunas",
+      "categorySlug": "facturas-y-medialunas",
+      "group": "facturas",
+      "price": 1300,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/d3079581-d6e9-49ea-8c0a-2d709619f5a9.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/d3079581-d6e9-49ea-8c0a-2d709619f5a9/0000_3b1fa4ed-913a-4a6d-baf8-fad89d9d53f4.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/d3079581-d6e9-49ea-8c0a-2d709619f5a9",
+      "featured": true
+    },
+    {
+      "id": "cf88977b-2250-48c1-a04a-30d9a373b523",
+      "name": "Budín común",
+      "description": "Budín casero clásico, ideal para la merienda. Venta por unidad.",
+      "category": "Budines, Muffins y Cupcakes",
+      "categorySlug": "budines-muffins-y-cupcakes",
+      "group": "budines",
+      "price": 5500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/cf88977b-2250-48c1-a04a-30d9a373b523.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/cf88977b-2250-48c1-a04a-30d9a373b523/0000_8dfd1665-2403-4851-9e3b-e4f762d2d808.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/cf88977b-2250-48c1-a04a-30d9a373b523",
+      "featured": false
+    },
+    {
+      "id": "85bb6ea2-e5e9-4a72-9c23-39b17872d5ad",
+      "name": "Budín de nuez",
+      "description": "Budín especial con nueces. Venta por unidad.",
+      "category": "Budines, Muffins y Cupcakes",
+      "categorySlug": "budines-muffins-y-cupcakes",
+      "group": "budines",
+      "price": 6000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/85bb6ea2-e5e9-4a72-9c23-39b17872d5ad.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/85bb6ea2-e5e9-4a72-9c23-39b17872d5ad/0000_f44be9e4-2c4d-425f-ad27-6f2605f31b48.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/85bb6ea2-e5e9-4a72-9c23-39b17872d5ad",
+      "featured": false
+    },
+    {
+      "id": "45d76185-42e8-4260-9cba-4d6f02705d2f",
+      "name": "Pan tipo casero",
+      "description": "Pan tipo casero de elaboración propia. Venta por kilo.",
+      "category": "Panes y Baguettes",
+      "categorySlug": "panes-y-baguettes",
+      "group": "panes",
+      "price": 2000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/45d76185-42e8-4260-9cba-4d6f02705d2f.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/45d76185-42e8-4260-9cba-4d6f02705d2f/0000_c6106e96-dd57-49d7-a13c-969692f37436.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/45d76185-42e8-4260-9cba-4d6f02705d2f",
+      "featured": false
+    },
+    {
+      "id": "60e6b652-952c-4fa9-ad3e-4ed870971b55",
+      "name": "Alfajor de maicena",
+      "description": "Alfajor de maicena casero, relleno con dulce de leche y coco rallado. Venta por unidad.",
+      "category": "Alfajores Artesanales",
+      "categorySlug": "alfajores-artesanales",
+      "group": "alfajores",
+      "price": 3000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/60e6b652-952c-4fa9-ad3e-4ed870971b55.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/60e6b652-952c-4fa9-ad3e-4ed870971b55/0000_fc51ed70-88a9-4517-b22f-645d7dc44994.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/60e6b652-952c-4fa9-ad3e-4ed870971b55",
+      "featured": false
+    },
+    {
+      "id": "673f3614-ba99-4051-8739-565200e953c7",
+      "name": "Budín con chips de chocolate",
+      "description": "Budín casero con chips de chocolate. Venta por unidad.",
+      "category": "Budines, Muffins y Cupcakes",
+      "categorySlug": "budines-muffins-y-cupcakes",
+      "group": "budines",
+      "price": 5500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/673f3614-ba99-4051-8739-565200e953c7.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/673f3614-ba99-4051-8739-565200e953c7/0000_33b4301e-2155-451b-8fc5-73b35958d496.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/673f3614-ba99-4051-8739-565200e953c7",
+      "featured": true
+    },
+    {
+      "id": "c024d8c9-76c0-4e7b-95fe-6204c6ab7b05",
+      "name": "Apolo",
+      "description": "Postre Apolo: capas de merengue crocante, crema y dulce de leche, bañado en chocolate. Venta por unidad.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 15000,
+      "originalPrice": 16500,
+      "discountPct": 9,
+      "image": "/images/products/c024d8c9-76c0-4e7b-95fe-6204c6ab7b05.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/c024d8c9-76c0-4e7b-95fe-6204c6ab7b05/0000_d05e534e-0cd3-434f-9da8-2d8b3260b67d.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/c024d8c9-76c0-4e7b-95fe-6204c6ab7b05",
+      "featured": false
+    },
+    {
+      "id": "1ede1c1f-b3f6-4c90-89e4-6c2569505186",
+      "name": "Tarta polaca especial de cereza",
+      "description": "Tarta polaca especial con cereza. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/1ede1c1f-b3f6-4c90-89e4-6c2569505186.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/1ede1c1f-b3f6-4c90-89e4-6c2569505186/0000_c0f0b782-1cff-488a-9f25-534294223c30.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/1ede1c1f-b3f6-4c90-89e4-6c2569505186",
+      "featured": false
+    },
+    {
+      "id": "ed3d964d-77a4-4198-bf37-70860b5feec8",
+      "name": "Rogel",
+      "description": "Rogel clásico: capas de masa fina con dulce de leche y merengue. Tamaño grande.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 12000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/ed3d964d-77a4-4198-bf37-70860b5feec8.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/ed3d964d-77a4-4198-bf37-70860b5feec8/0000_019edd32-dfe9-4047-a4de-88e608373303.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/ed3d964d-77a4-4198-bf37-70860b5feec8",
+      "featured": false
+    },
+    {
+      "id": "a7beda1b-8493-4551-9091-743255505136",
+      "name": "Tarta de ricota con dulce de leche",
+      "description": "Tarta de ricota con dulce de leche. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/a7beda1b-8493-4551-9091-743255505136.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/a7beda1b-8493-4551-9091-743255505136/0000_a43051c0-3078-4dab-87ad-92806810c822.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/a7beda1b-8493-4551-9091-743255505136",
+      "featured": false
+    },
+    {
+      "id": "c1f0f5bc-eae0-4205-8881-7dd010263695",
+      "name": "Budín de Oreo",
+      "description": "Budín casero con galletitas Oreo. Venta por unidad.",
+      "category": "Budines, Muffins y Cupcakes",
+      "categorySlug": "budines-muffins-y-cupcakes",
+      "group": "budines",
+      "price": 5500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/c1f0f5bc-eae0-4205-8881-7dd010263695.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/c1f0f5bc-eae0-4205-8881-7dd010263695/0000_eafa0a49-4522-4cc8-8450-95aa56c88c96.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/c1f0f5bc-eae0-4205-8881-7dd010263695",
+      "featured": false
+    },
+    {
+      "id": "38e22935-dbbc-42fb-8c61-87878320da55",
+      "name": "Budín de dulce de leche",
+      "description": "Budín casero con dulce de leche. Venta por unidad.",
+      "category": "Budines, Muffins y Cupcakes",
+      "categorySlug": "budines-muffins-y-cupcakes",
+      "group": "budines",
+      "price": 5500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/38e22935-dbbc-42fb-8c61-87878320da55.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/38e22935-dbbc-42fb-8c61-87878320da55/0000_bbfbebfc-e510-43b1-8b9e-7a3d63299f29.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/38e22935-dbbc-42fb-8c61-87878320da55",
+      "featured": false
+    },
+    {
+      "id": "490e9878-9d1f-499d-b136-89a6ea2b2811",
+      "name": "Café para llevar",
+      "description": "Café para llevar. Elegí chico o grande.",
+      "category": "Café de Especialidad y Calientes",
+      "categorySlug": "cafe-de-especialidad-y-calientes",
+      "group": "cafe",
+      "price": 3000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/490e9878-9d1f-499d-b136-89a6ea2b2811.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/490e9878-9d1f-499d-b136-89a6ea2b2811/0000_ec9f26f4-b5bc-4cb6-9b09-0c1b7d457318.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/490e9878-9d1f-499d-b136-89a6ea2b2811",
+      "featured": true
+    },
+    {
+      "id": "50c7efe2-4bb4-4678-90b8-94e629f2d218",
+      "name": "Masas secas",
+      "description": "Surtido de masas secas caseras. Elegí 100 gramos o un kilo.",
+      "category": "Masas Finas y Secas",
+      "categorySlug": "masas-finas-y-secas",
+      "group": "masas",
+      "price": 2800,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/50c7efe2-4bb4-4678-90b8-94e629f2d218.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/50c7efe2-4bb4-4678-90b8-94e629f2d218/0000_72b75a5f-3073-4edf-bb77-57b34845a21a.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/50c7efe2-4bb4-4678-90b8-94e629f2d218",
+      "featured": true
+    },
+    {
+      "id": "a4bc4f8a-5768-48bf-8101-955bae502a20",
+      "name": "Tarta polaca especial de manzana",
+      "description": "Tarta polaca especial con manzana. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/a4bc4f8a-5768-48bf-8101-955bae502a20.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/a4bc4f8a-5768-48bf-8101-955bae502a20/0000_21b6baec-74c6-4a06-bc5b-91f17a7e8d29.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/a4bc4f8a-5768-48bf-8101-955bae502a20",
+      "featured": false
+    },
+    {
+      "id": "fd8219e9-e021-468f-b1a9-9d43235ca212",
+      "name": "Tarta de ricota clásica",
+      "description": "Tarta de ricota clásica, masa casera. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 12000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/fd8219e9-e021-468f-b1a9-9d43235ca212.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/fd8219e9-e021-468f-b1a9-9d43235ca212/0000_e1650bd4-8b74-4bef-8584-c8b27a5d3580.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/fd8219e9-e021-468f-b1a9-9d43235ca212",
+      "featured": false
+    },
+    {
+      "id": "a236bec1-6b26-4281-bfb3-9e69730bfa22",
+      "name": "Porción de frola",
+      "description": "Porción de tarta de frola con dulce de membrillo o batata.",
+      "category": "Postres Individuales",
+      "categorySlug": "postres-individuales",
+      "group": "postres",
+      "price": 6000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/a236bec1-6b26-4281-bfb3-9e69730bfa22.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/a236bec1-6b26-4281-bfb3-9e69730bfa22/0000_77753ff1-c649-458a-9b42-e70d7e56994d.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/a236bec1-6b26-4281-bfb3-9e69730bfa22",
+      "featured": false
+    },
+    {
+      "id": "f778cea9-b125-4128-b570-9f3508f96681",
+      "name": "Pan dulce con chips de chocolate",
+      "description": "El Pan dulce con chips de chocolate es una versión artesanal y golosa del clásico navideño, ideal para quienes prefieren disfrutar de una miga tierna sin frutas abrillantadas ni frutos secos.",
+      "category": "Tortas, Budines y Muffins",
+      "categorySlug": "tortas-budines-y-muffins",
+      "group": "budines",
+      "price": 12000,
+      "originalPrice": 12800,
+      "discountPct": 6,
+      "image": "/images/products/f778cea9-b125-4128-b570-9f3508f96681.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/f778cea9-b125-4128-b570-9f3508f96681/0000_7bfd2de6-6e77-4ea2-82ec-8b2d7298e4a9.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/f778cea9-b125-4128-b570-9f3508f96681",
+      "featured": true
+    },
+    {
+      "id": "8ef9771c-5f50-4883-b811-a2c3d32395cf",
+      "name": "Espumitas porción",
+      "description": "Porción individual de espumitas con crema y dulce de leche.",
+      "category": "Postres Individuales",
+      "categorySlug": "postres-individuales",
+      "group": "postres",
+      "price": 3500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/8ef9771c-5f50-4883-b811-a2c3d32395cf.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/8ef9771c-5f50-4883-b811-a2c3d32395cf/0000_a6d1e46b-ef79-4372-bbe7-3b80bc5465e8.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/8ef9771c-5f50-4883-b811-a2c3d32395cf",
+      "featured": false
+    },
+    {
+      "id": "57de4eea-0c9f-44ac-bcb7-a65fa7968458",
+      "name": "Marquise",
+      "description": "Postre marquise con chocolate, crema y merengue. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 15000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/57de4eea-0c9f-44ac-bcb7-a65fa7968458.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/57de4eea-0c9f-44ac-bcb7-a65fa7968458/0000_55e22610-c3eb-455d-982a-000e70cdeb06.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/57de4eea-0c9f-44ac-bcb7-a65fa7968458",
+      "featured": false
+    },
+    {
+      "id": "90596408-da18-458f-86ee-a6c45d050693",
+      "name": "Alfajor negro",
+      "description": "Alfajor bañado en chocolate negro. Venta por unidad.",
+      "category": "Alfajores Artesanales",
+      "categorySlug": "alfajores-artesanales",
+      "group": "alfajores",
+      "price": 3500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/90596408-da18-458f-86ee-a6c45d050693.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/90596408-da18-458f-86ee-a6c45d050693/0000_d9104f33-5d61-4b1c-92ff-5395ab1e3690.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/90596408-da18-458f-86ee-a6c45d050693",
+      "featured": false
+    },
+    {
+      "id": "aba7ae62-5e38-435b-99cc-a8ea8b95ebbe",
+      "name": "Tarta polaca especial de nuez",
+      "description": "Tarta polaca especial con nuez. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/aba7ae62-5e38-435b-99cc-a8ea8b95ebbe.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/aba7ae62-5e38-435b-99cc-a8ea8b95ebbe/0000_5b421431-b9af-4a73-aa3e-d84489c47efd.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/aba7ae62-5e38-435b-99cc-a8ea8b95ebbe",
+      "featured": false
+    },
+    {
+      "id": "ec7758e0-a615-4ea9-83ab-ab59bd3082bf",
+      "name": "Tortas por kilo",
+      "description": "Tortas caseras de elaboración propia. Venta por kilo. Consultá los sabores del día.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 15000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/ec7758e0-a615-4ea9-83ab-ab59bd3082bf.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/ec7758e0-a615-4ea9-83ab-ab59bd3082bf/0000_8731e648-86e7-4771-afcc-e18f339517ac.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/ec7758e0-a615-4ea9-83ab-ab59bd3082bf",
+      "featured": false
+    },
+    {
+      "id": "45154ed2-bdaf-40c2-8b25-abe3aa21a632",
+      "name": "Tarta polaca común de Oreo",
+      "description": "Tarta polaca común con galletitas Oreo. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 12000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/45154ed2-bdaf-40c2-8b25-abe3aa21a632.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/45154ed2-bdaf-40c2-8b25-abe3aa21a632/0000_75a5876f-2cec-4fc7-9d19-d3f92b4afe81.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/45154ed2-bdaf-40c2-8b25-abe3aa21a632",
+      "featured": false
+    },
+    {
+      "id": "1af0cd42-54ec-4bc5-a69f-ae45ee032bad",
+      "name": "Tarta polaca común con chips",
+      "description": "Tarta polaca común con chips de chocolate. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 12000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/1af0cd42-54ec-4bc5-a69f-ae45ee032bad.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/1af0cd42-54ec-4bc5-a69f-ae45ee032bad/0000_1a682efa-65be-4376-94b1-f34d7523e871.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/1af0cd42-54ec-4bc5-a69f-ae45ee032bad",
+      "featured": false
+    },
+    {
+      "id": "641a945f-e019-4b85-b300-aec187e0605f",
+      "name": "Alfajor de nuez",
+      "description": "Alfajor relleno con dulce de leche y nueces, bañado en chocolate. Venta por unidad.",
+      "category": "Alfajores Artesanales",
+      "categorySlug": "alfajores-artesanales",
+      "group": "alfajores",
+      "price": 3500,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/641a945f-e019-4b85-b300-aec187e0605f.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/641a945f-e019-4b85-b300-aec187e0605f/0000_4211ce09-7b18-481b-b147-2caafec811de.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/641a945f-e019-4b85-b300-aec187e0605f",
+      "featured": false
+    },
+    {
+      "id": "ca6e22e0-bb2c-423d-a146-b4172b0c00b3",
+      "name": "Budín de cereza",
+      "description": "Budín especial con cerezas. Venta por unidad.",
+      "category": "Budines, Muffins y Cupcakes",
+      "categorySlug": "budines-muffins-y-cupcakes",
+      "group": "budines",
+      "price": 6000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/ca6e22e0-bb2c-423d-a146-b4172b0c00b3.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/ca6e22e0-bb2c-423d-a146-b4172b0c00b3/0000_fe8f4130-97e5-4815-a3a1-b17ea3fcd0d5.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/ca6e22e0-bb2c-423d-a146-b4172b0c00b3",
+      "featured": false
+    },
+    {
+      "id": "4f74bfc3-7544-4fe9-bfe3-b48d39947af8",
+      "name": "Cheesecake por kilo",
+      "description": "Cheesecake casero con base de galletitas. Venta por kilo.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 17000,
+      "originalPrice": 18500,
+      "discountPct": 8,
+      "image": "/images/products/4f74bfc3-7544-4fe9-bfe3-b48d39947af8.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/4f74bfc3-7544-4fe9-bfe3-b48d39947af8/0000_7b11ab0f-6852-4a1a-bcc5-3b75ae9b61f2.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/4f74bfc3-7544-4fe9-bfe3-b48d39947af8",
+      "featured": true
+    },
+    {
+      "id": "5e580c2f-6779-491e-a8a0-d39e90b01c96",
+      "name": "Tortitas",
+      "description": "Tortitas caseras. Elegí unidad, media docena o docena.",
+      "category": "Masas Finas y Secas",
+      "categorySlug": "masas-finas-y-secas",
+      "group": "masas",
+      "price": 800,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/5e580c2f-6779-491e-a8a0-d39e90b01c96.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/5e580c2f-6779-491e-a8a0-d39e90b01c96/0000_f93a5143-0736-4c4c-9f68-b7605e94defd.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/5e580c2f-6779-491e-a8a0-d39e90b01c96",
+      "featured": false
+    },
+    {
+      "id": "f74673a3-fd96-493f-b5fd-d771d5d26286",
+      "name": "Tarta polaca especial de almendras",
+      "description": "Tarta polaca especial con almendras. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/f74673a3-fd96-493f-b5fd-d771d5d26286.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/f74673a3-fd96-493f-b5fd-d771d5d26286/0000_8996c813-d3fd-4608-9eec-a9c3ff8fef08.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/f74673a3-fd96-493f-b5fd-d771d5d26286",
+      "featured": false
+    },
+    {
+      "id": "0eb8b9b3-d948-407d-821e-e7d51d77e505",
+      "name": "Alfajor de Nutella",
+      "description": "Alfajor relleno con Nutella, bañado en chocolate. Venta por unidad.",
+      "category": "Alfajores Artesanales",
+      "categorySlug": "alfajores-artesanales",
+      "group": "alfajores",
+      "price": 3500,
+      "originalPrice": 3800,
+      "discountPct": 8,
+      "image": "/images/products/0eb8b9b3-d948-407d-821e-e7d51d77e505.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/0eb8b9b3-d948-407d-821e-e7d51d77e505/0000_2f083281-1070-451f-9abb-d74e4bac8933.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/0eb8b9b3-d948-407d-821e-e7d51d77e505",
+      "featured": true
+    },
+    {
+      "id": "404d1cb8-9cb0-4441-98f9-f913c17a9ab8",
+      "name": "Budín de almendras",
+      "description": "Budín especial con almendras. Venta por unidad.",
+      "category": "Budines, Muffins y Cupcakes",
+      "categorySlug": "budines-muffins-y-cupcakes",
+      "group": "budines",
+      "price": 6000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/404d1cb8-9cb0-4441-98f9-f913c17a9ab8.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/404d1cb8-9cb0-4441-98f9-f913c17a9ab8/0000_9aa3c14d-9d5c-4b45-bc24-44e1000caae8.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/404d1cb8-9cb0-4441-98f9-f913c17a9ab8",
+      "featured": false
+    },
+    {
+      "id": "6b63d6a8-8784-4cdd-a576-f95a6fddb6ff",
+      "name": "Tarta polaca especial de frutos rojos",
+      "description": "Tarta polaca especial con frutos rojos. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 14000,
+      "originalPrice": 15200,
+      "discountPct": 8,
+      "image": "/images/products/6b63d6a8-8784-4cdd-a576-f95a6fddb6ff.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/6b63d6a8-8784-4cdd-a576-f95a6fddb6ff/0000_fcd5592b-2e7a-479a-b862-f920023f87a9.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/6b63d6a8-8784-4cdd-a576-f95a6fddb6ff",
+      "featured": false
+    },
+    {
+      "id": "a13c5241-1730-4bac-b362-fbfe976df0fc",
+      "name": "Tarta polaca común de dulce de leche",
+      "description": "Tarta polaca común con dulce de leche. Tamaño grande, para compartir.",
+      "category": "Tortas y Tartas Dulces",
+      "categorySlug": "tortas-y-tartas-dulces",
+      "group": "tortas",
+      "price": 12000,
+      "originalPrice": null,
+      "discountPct": 0,
+      "image": "/images/products/a13c5241-1730-4bac-b362-fbfe976df0fc.jpg",
+      "imageRemote": "https://alma-riders.s3.us-east-2.amazonaws.com/products/a13c5241-1730-4bac-b362-fbfe976df0fc/0000_5da63ae8-fc57-415e-8552-cedebf149e22.jpg",
+      "productUrl": "https://almaorders.com.ar/producto/a13c5241-1730-4bac-b362-fbfe976df0fc",
+      "featured": false
+    }
+  ],
+  "totalProducts": 38,
+  "updatedAt": "2026-12-23T00:17:55.407Z",
+  "source": "baked"
+}

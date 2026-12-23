@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mi Pastelerita · estilos base y efectos
+   ===================================================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* Iconos de Material Symbols (mismo tamaño y alineación del diseño original) */
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Aparición al hacer scroll */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Navegación principal: link activo según la sección visible */
+.nav-link {
+  border-bottom: 2px solid transparent;
+  padding-bottom: 4px;
+}
+.nav-link.is-active {
+  color: #301104;
+  border-bottom-color: #301104;
+}
+
+/* Categorías: estado seleccionado */
+.category-pill[aria-pressed="true"] > div:first-child {
+  border-color: #0D9488;
+  box-shadow: 0 6px 16px -8px rgba(0, 106, 97, 0.55);
+}
+.category-pill[aria-pressed="true"] > span {
+  color: #006A61;
+}
+
+/* Transición suave del hero al cambiar de slide */
+#hero-image {
+  transition: opacity 300ms ease;
+}
+#hero-image.is-switching {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  #hero-image {
+    transition: none;
+  }
+}

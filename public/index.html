@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Pastelerita — Bakery &amp; Coffee | Pedí online en Alma Orders</title>
+  <meta name="description" content="Mi Pastelerita Bakery &amp; Coffee en San Rafael, Mendoza: tortas, tartas, alfajores, facturas, budines, panes y café de especialidad. Pedí online con envío o retiro por Alma Orders.">
+  <meta name="theme-color" content="#301104">
+  <link rel="icon" type="image/png" href="/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Mi Pastelerita">
+  <meta property="og:title" content="Mi Pastelerita — Bakery &amp; Coffee">
+  <meta property="og:description" content="Tortas artesanales, pastelería fina y café de especialidad en San Rafael, Mendoza. Pedí online en Alma Orders.">
+  <meta property="og:image" content="/images/hero-1.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&amp;family=Alata&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Announcement Bar -->
+    <div id="announcement-bar" class="bg-light-primary text-light-on-primary py-2.5 px-4 relative z-40">
+      <div class="max-w-[1200px] mx-auto flex items-center justify-center gap-2 text-center">
+        <span class="material-symbols-outlined text-title-md text-light-inverse-primary shrink-0" aria-hidden="true">local_shipping</span>
+        <p class="font-label text-label-sm tracking-wide">
+          Pedí online por Alma Orders con envío a domicilio &nbsp;|&nbsp; Horneado fresco todos los días
+        </p>
+        <button id="close-announcement" type="button" aria-label="Cerrar aviso" class="absolute right-4 top-1/2 -translate-y-1/2 text-light-on-primary/80 hover:text-light-on-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest/95 backdrop-blur-md border-b border-light-outline-variant/50">
+      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-3 lg:gap-6">
+        <!-- Brand Logo -->
+        <a href="#inicio" class="flex items-center gap-3 shrink-0 group" aria-label="Mi Pastelerita — Inicio">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden bg-light-surface-container-low border border-light-outline-variant/60 flex items-center justify-center transition-transform duration-hover-lift ease-hover-lift group-hover:scale-105">
+            <img src="/images/logo.png" alt="Logo de Mi Pastelerita Bakery &amp; Coffee" class="w-full h-full object-cover">
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg font-bold text-light-primary leading-tight">Mi Pastelerita</span>
+            <span class="hidden sm:block font-label text-label-sm text-light-secondary tracking-wider uppercase">Bakery &amp; Coffee</span>
+          </div>
+        </a>
+
+        <!-- Center Navigation -->
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
+          <a href="#inicio" data-nav-link="inicio" class="nav-link is-active font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Inicio</a>
+          <a href="#favoritos" data-nav-link="favoritos" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Productos</a>
+          <a href="#alma-orders" data-nav-link="alma-orders" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Alma Orders</a>
+          <a href="#nosotros" data-nav-link="nosotros" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Nosotros</a>
+          <a href="#comunidad" data-nav-link="comunidad" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Reseñas</a>
+        </nav>
+
+        <!-- Right Action Icons -->
+        <div class="flex items-center gap-1 sm:gap-2">
+          <button id="toggle-search-btn" type="button" aria-label="Buscar productos" aria-expanded="false" aria-controls="search-drawer" class="w-10 h-10 rounded-full flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg">search</span>
+          </button>
+          <button id="wishlist-filter-btn" type="button" aria-label="Ver mis favoritos" aria-pressed="false" class="w-10 h-10 rounded-full flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change relative">
+            <span class="material-symbols-outlined text-title-lg">favorite</span>
+            <span id="wishlist-count" class="hidden absolute top-1 right-1 w-4 h-4 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm items-center justify-center leading-none">0</span>
+          </button>
+          <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+            <span>Pedir Online</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 rounded-full flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Search Bar -->
+      <div id="search-drawer" class="hidden border-t border-light-outline-variant/40 bg-light-surface-container-low px-4 sm:px-6 py-3">
+        <div class="max-w-[1200px] mx-auto flex items-center gap-3">
+          <span class="material-symbols-outlined text-light-outline" aria-hidden="true">search</span>
+          <input id="product-search-input" type="search" placeholder="Buscar tortas, alfajores, facturas, café..." aria-label="Buscar productos" autocomplete="off" class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline">
+          <span id="search-status" class="hidden sm:block font-label text-label-sm text-light-on-surface-variant shrink-0" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant/40 bg-light-surface-container-lowest px-4 sm:px-6 py-4">
+        <nav aria-label="Navegación móvil" class="flex flex-col">
+          <a href="#inicio" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Inicio</a>
+          <a href="#favoritos" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Productos</a>
+          <a href="#alma-orders" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Alma Orders</a>
+          <a href="#nosotros" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Nosotros</a>
+          <a href="#comunidad" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5">Reseñas</a>
+        </nav>
+        <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="mt-4 w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span>Pedir Online en Alma Orders</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section id="inicio" class="relative overflow-hidden bg-light-surface-container-low min-h-[540px] flex flex-col justify-between">
+        <!-- Full-bleed edge-to-edge Hero Image -->
+        <div class="absolute inset-0 z-0">
+          <img id="hero-image" src="/images/hero-1.jpg" alt="Cheesecake con frutillas y arándanos de Mi Pastelerita" class="w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-surface-container-low via-light-surface-container-low/85 to-transparent"></div>
+        </div>
+
+        <div class="max-w-[1200px] w-full mx-auto px-6 lg:px-page-margin py-16 lg:py-24 relative z-10">
+          <div class="max-w-xl">
+            <div class="inline-flex items-center gap-2 mb-3">
+              <span class="font-headline italic text-headline-md text-light-primary-container">
+                Bienvenidos a Mi Pastelerita
+              </span>
+              <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span>
+            </div>
+
+            <h1 id="hero-title" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance mb-5">
+              Horneado Fresco Con Amor
+            </h1>
+
+            <p id="hero-subtitle" class="font-body text-body-lg text-light-on-surface-variant max-w-md text-pretty mb-8">
+              Disfrutá nuestras tortas artesanales, pastelería fina y café de especialidad, elaborados cada mañana con los mejores ingredientes.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container hover:-translate-y-0.5 shadow-sm">
+                <span>Pedir en Alma Orders</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-secondary text-light-secondary bg-light-surface-container-lowest/95 px-5 py-3 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-secondary hover:text-light-on-secondary hover:-translate-y-0.5">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">star_rate</span>
+                <span>Dejanos tu Reseña</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Dots -->
+        <div class="pb-6 pt-2 flex items-center justify-center gap-2.5 relative z-10">
+          <button type="button" data-slide="0" aria-label="Ver slide 1" aria-current="true" class="hero-dot w-2.5 h-2.5 rounded-full bg-light-primary transition-transform duration-state-change scale-110"></button>
+          <button type="button" data-slide="1" aria-label="Ver slide 2" aria-current="false" class="hero-dot w-2.5 h-2.5 rounded-full border border-light-primary bg-light-surface-container-lowest/70 hover:bg-light-primary/40 transition-colors duration-state-change"></button>
+          <button type="button" data-slide="2" aria-label="Ver slide 3" aria-current="false" class="hero-dot w-2.5 h-2.5 rounded-full border border-light-primary bg-light-surface-container-lowest/70 hover:bg-light-primary/40 transition-colors duration-state-change"></button>
+        </div>
+      </section>
+
+      <!-- Compra por Categoría -->
+      <section id="categorias" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin py-14 reveal-on-scroll">
+        <div class="flex items-center gap-3 sm:gap-6 mb-10">
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+          <h2 class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center shrink-0">
+            Compra por Categoría
+          </h2>
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+        </div>
+
+        <!-- Los círculos se generan con las categorías reales del catálogo (app.js) -->
+        <div id="categories-grid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-x-4 gap-y-7 place-items-center">
+          <noscript>
+            <p class="col-span-full font-body text-body-md text-light-on-surface-variant">Activá JavaScript para filtrar el catálogo por categoría.</p>
+          </noscript>
+        </div>
+      </section>
+
+      <!-- Nuestros Favoritos -->
+      <section id="favoritos" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-3 sm:gap-x-4 lg:gap-x-6 mb-4">
+          <div class="hidden sm:block h-px flex-1 bg-light-outline-variant/60"></div>
+          <h2 class="flex-1 sm:flex-none font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center sm:shrink-0">
+            Nuestros Favoritos
+          </h2>
+          <button id="reset-filter-btn" type="button" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-sm shrink-0 hover:bg-light-primary-container transition-colors duration-state-change">
+            <span id="reset-filter-label">Ver Todo</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+
+        <p id="results-status" class="font-label text-label-sm text-light-on-surface-variant mb-8 text-center sm:text-left" aria-live="polite">Cargando catálogo…</p>
+
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch"></div>
+
+        <div id="products-empty" class="hidden rounded-lg border border-dashed border-light-outline-variant bg-light-surface-container-low p-10 text-center">
+          <span class="material-symbols-outlined text-display-md text-light-outline" aria-hidden="true">search_off</span>
+          <p class="font-title text-title-lg text-light-on-surface mt-2 mb-1">No encontramos productos con ese filtro</p>
+          <p class="font-body text-body-md text-light-on-surface-variant mb-5">Probá con otra búsqueda o mirá todo el catálogo.</p>
+          <button type="button" data-action="reset" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+            <span>Ver Todo</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Special Offer Banner (se completa con la mejor oferta real del catálogo) -->
+      <section id="oferta" class="hidden max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="rounded-xl bg-light-primary-container text-light-on-primary overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center relative shadow-md">
+          <div class="md:col-span-6 p-8 lg:p-12 relative z-10">
+            <span class="font-body text-title-md text-light-on-primary-container block mb-1">
+              Oferta Especial
+            </span>
+            <h2 id="offer-discount" class="font-display text-display-md-mobile md:text-display-md text-light-on-primary mb-2">
+              Oferta
+            </h2>
+            <p id="offer-text" class="font-body text-body-lg text-light-on-primary-container mb-6">
+              En Alma Orders
+            </p>
+            <a id="offer-link" href="#favoritos" class="inline-flex items-center gap-2 rounded-full border border-light-on-primary-container/70 bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-lg hover:bg-light-secondary hover:border-light-secondary transition-colors duration-state-change">
+              <span>Ver Oferta</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="md:col-span-6 h-60 md:h-72 relative overflow-hidden">
+            <img id="offer-image" src="/images/hero-1.jpg" alt="Oferta especial de Mi Pastelerita" class="w-full h-full object-cover object-center">
+            <div class="hidden md:block absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-light-primary-container to-transparent pointer-events-none"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sobre Mi Pastelerita -->
+      <section id="nosotros" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="flex items-center gap-3 sm:gap-6 mb-10">
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+          <h2 class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center shrink-0">
+            Sobre Mi Pastelerita
+          </h2>
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-6 rounded-lg overflow-hidden shadow-sm">
+            <img src="/images/banner.jpg" alt="Interior de Mi Pastelerita Bakery &amp; Coffee en San Rafael" loading="lazy" class="w-full h-72 object-cover transition-transform duration-hover-lift hover:scale-105">
+          </div>
+          <div class="md:col-span-6 flex flex-col items-start gap-4">
+            <h3 class="font-headline text-headline-md text-light-on-surface">
+              Horneado con Pasión, Servido con Amor
+            </h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              En Mi Pastelerita Bakery &amp; Coffee creemos en la magia de lo recién horneado. Desde tortas y tartas artesanales hasta facturas hojaldradas, alfajores, budines y café de especialidad, cada creación está hecha con dedicación e ingredientes seleccionados en San Rafael, Mendoza.
+            </p>
+            <ul class="flex flex-col gap-1.5 font-body text-body-md text-light-on-surface-variant">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">schedule</span>
+                <span id="nosotros-hours">Consultá los horarios de atención.</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">call</span>
+                <a href="https://wa.me/5493402487690" target="_blank" rel="noopener noreferrer" class="hover:text-light-primary transition-colors">+54 9 3402 48-7690 (WhatsApp)</a>
+              </li>
+            </ul>
+            <a href="https://www.instagram.com/mipastelerita.sr/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span>Conocer Más</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comunidad: Google Maps Reviews & Instagram -->
+      <section id="comunidad" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Google Maps Review Card -->
+          <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex items-center justify-between gap-4 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-light-primary hover:shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">location_on</span>
+              </div>
+              <div>
+                <span class="font-mono text-mono-sm text-light-secondary block mb-1">Google Maps</span>
+                <h3 class="font-title text-title-lg font-bold text-light-on-surface">
+                  Dejanos tu Reseña en Google Maps
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Tocá acá para ubicarnos y compartir tu experiencia en Mi Pastelerita.
+                </p>
+              </div>
+            </div>
+            <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-hover:translate-x-1">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </span>
+          </a>
+
+          <!-- Instagram Card -->
+          <a href="https://www.instagram.com/mipastelerita.sr/" target="_blank" rel="noopener noreferrer" class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-6 flex items-center justify-between gap-4 transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1 hover:border-light-secondary hover:shadow-md">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">photo_camera</span>
+              </div>
+              <div>
+                <span class="font-mono text-mono-sm text-light-secondary block mb-1">@mipastelerita.sr</span>
+                <h3 class="font-title text-title-lg font-bold text-light-on-surface">
+                  Seguinos en Instagram
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Descubrí lanzamientos diarios, mesas dulces y promociones exclusivas.
+                </p>
+              </div>
+            </div>
+            <span class="w-10 h-10 rounded-full bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0 transition-transform duration-state-change group-hover:translate-x-1">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Pedidos Online: Alma Orders -->
+      <section id="alma-orders" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-16 reveal-on-scroll">
+        <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-8 lg:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
+          <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 px-6 py-4 flex items-center justify-center shrink-0 shadow-sm">
+              <img src="/images/alma-orders.png" alt="Alma Orders" class="h-8 w-auto">
+            </div>
+            <div>
+              <h3 class="font-headline text-headline-md text-light-on-surface mb-1">
+                Pedí Online por Alma Orders
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-lg text-pretty">
+                Explorá el menú completo de Mi Pastelerita, elegí tus tortas, facturas o café favoritos y realizá tu pedido con entrega rápida o retiro en sucursal directamente desde Alma Orders.
+              </p>
+            </div>
+          </div>
+
+          <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" data-alma-launch class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 font-label text-label-lg hover:bg-light-primary-container transition-transform duration-state-change hover:-translate-y-0.5 shrink-0 shadow-sm">
+            <span>Ir a Alma Orders</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-light-primary text-light-on-primary pt-14 pb-8">
+      <div class="max-w-[1200px] mx-auto px-6 lg:px-page-margin">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-light-on-primary/15">
+          <!-- Brand Column -->
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full overflow-hidden bg-light-surface-container-low shrink-0">
+                <img src="/images/logo.png" alt="Logo de Mi Pastelerita" class="w-full h-full object-cover">
+              </div>
+              <div>
+                <p class="font-headline text-title-lg font-bold text-light-on-primary">Mi Pastelerita</p>
+                <p class="font-label text-label-sm text-light-inverse-primary uppercase tracking-wider">Bakery &amp; Coffee</p>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-on-primary/80">
+              La vida es más dulce con nuestras delicias horneadas cada día.
+            </p>
+            <div class="flex items-center gap-3 pt-1">
+              <a href="https://www.instagram.com/mipastelerita.sr/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Mi Pastelerita" class="w-9 h-9 rounded-full bg-light-on-primary/10 hover:bg-light-secondary flex items-center justify-center text-light-on-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+              </a>
+              <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" aria-label="Ubicación y reseñas en Google Maps" class="w-9 h-9 rounded-full bg-light-on-primary/10 hover:bg-light-secondary flex items-center justify-center text-light-on-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              </a>
+              <a href="https://wa.me/5493402487690" target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp" class="w-9 h-9 rounded-full bg-light-on-primary/10 hover:bg-light-secondary flex items-center justify-center text-light-on-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="font-title text-title-md font-bold text-light-on-primary mb-4">Enlaces Rápidos</h4>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-primary/80">
+              <li><a href="#inicio" class="hover:text-light-on-primary transition-colors">Inicio</a></li>
+              <li><a href="#favoritos" class="hover:text-light-on-primary transition-colors">Productos</a></li>
+              <li><a href="#nosotros" class="hover:text-light-on-primary transition-colors">Nosotros</a></li>
+              <li><a href="#comunidad" class="hover:text-light-on-primary transition-colors">Reseñas</a></li>
+            </ul>
+          </div>
+
+          <!-- Customer Care -->
+          <div>
+            <h4 class="font-title text-title-md font-bold text-light-on-primary mb-4">Pedidos y Envíos</h4>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-primary/80">
+              <li><a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">Pedir en Alma Orders</a></li>
+              <li><a href="#favoritos" class="hover:text-light-on-primary transition-colors">Catálogo y precios</a></li>
+              <li><a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">Cómo llegar</a></li>
+              <li><a href="https://www.instagram.com/mipastelerita.sr/" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">Instagram Oficial</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Hours -->
+          <div>
+            <h4 class="font-title text-title-md font-bold text-light-on-primary mb-4">Contacto y Horarios</h4>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-primary/80">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <a href="https://wa.me/5493402487690" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">+54 9 3402 48-7690</a>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">schedule</span>
+                <span id="footer-hours">San Rafael, Mendoza</span>
+              </li>
+              <li>
+                <span id="open-status" class="inline-flex items-center gap-2 rounded-full bg-light-on-primary/10 px-3 py-1 font-label text-label-sm text-light-on-primary">
+                  <span class="w-2 h-2 rounded-full bg-light-on-primary/60" aria-hidden="true"></span>
+                  <span id="open-status-text">Consultando horario…</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-6 text-center">
+          <p class="font-label text-label-sm text-light-on-primary/70">
+            © 2026 Mi Pastelerita Bakery &amp; Coffee. Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-banner" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 rounded-full bg-light-primary text-light-on-primary px-5 py-3 shadow-lg transition-transform duration-state-change">
+    <span class="material-symbols-outlined text-title-md text-light-secondary-container" aria-hidden="true">check_circle</span>
+    <span id="toast-message" class="font-label text-label-sm">Listo</span>
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
