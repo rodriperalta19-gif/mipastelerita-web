@@ -36,8 +36,10 @@
     </div>
 
     <!-- Header / Navigation -->
-    <header class="sticky top-0 z-30 bg-light-surface-container-lowest/95 backdrop-blur-md border-b border-light-outline-variant/50">
-      <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-page-margin h-20 flex items-center justify-between gap-3 lg:gap-6">
+    <header id="site-header" class="sticky top-0 z-30 px-3 sm:px-4 pt-3 pb-1">
+      <div id="nav-shell" class="nav-shell max-w-[1200px] mx-auto">
+        <span class="nav-glare" aria-hidden="true"></span>
+        <div class="relative z-10 px-3 sm:px-5 h-16 lg:h-[68px] flex items-center justify-between gap-3 lg:gap-6">
         <!-- Brand Logo -->
         <a href="#inicio" class="flex items-center gap-3 shrink-0 group" aria-label="Mi Pastelerita — Inicio">
           <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden bg-light-surface-container-low border border-light-outline-variant/60 flex items-center justify-center transition-transform duration-hover-lift ease-hover-lift group-hover:scale-105">
@@ -50,12 +52,13 @@
         </a>
 
         <!-- Center Navigation -->
-        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
-          <a href="#inicio" data-nav-link="inicio" class="nav-link is-active font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Inicio</a>
-          <a href="#favoritos" data-nav-link="favoritos" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Productos</a>
-          <a href="#alma-orders" data-nav-link="alma-orders" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Alma Orders</a>
-          <a href="#nosotros" data-nav-link="nosotros" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Nosotros</a>
-          <a href="#comunidad" data-nav-link="comunidad" class="nav-link font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Reseñas</a>
+        <nav id="primary-nav" aria-label="Navegación principal" class="hidden lg:flex items-center relative gap-1">
+          <span id="nav-pill" class="nav-pill" aria-hidden="true"></span>
+          <a href="#inicio" data-nav-link="inicio" class="nav-link is-active font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Inicio</a>
+          <a href="#favoritos" data-nav-link="favoritos" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Productos</a>
+          <a href="#alma-orders" data-nav-link="alma-orders" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Alma Orders</a>
+          <a href="#nosotros" data-nav-link="nosotros" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Nosotros</a>
+          <a href="#comunidad" data-nav-link="comunidad" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Reseñas</a>
         </nav>
 
         <!-- Right Action Icons -->
@@ -67,7 +70,7 @@
             <span class="material-symbols-outlined text-title-lg">favorite</span>
             <span id="wishlist-count" class="hidden absolute top-1 right-1 w-4 h-4 rounded-full bg-light-secondary text-light-on-secondary font-mono text-mono-sm items-center justify-center leading-none">0</span>
           </button>
-          <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="hidden md:inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+          <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="btn-sheen hidden md:inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
             <span>Pedir Online</span>
             <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
           </a>
@@ -78,7 +81,7 @@
       </div>
 
       <!-- Expandable Search Bar -->
-      <div id="search-drawer" class="hidden border-t border-light-outline-variant/40 bg-light-surface-container-low px-4 sm:px-6 py-3">
+      <div id="search-drawer" class="hidden relative z-10 border-t border-light-outline-variant/40 px-4 sm:px-6 py-3">
         <div class="max-w-[1200px] mx-auto flex items-center gap-3">
           <span class="material-symbols-outlined text-light-outline" aria-hidden="true">search</span>
           <input id="product-search-input" type="search" placeholder="Buscar tortas, alfajores, facturas, café..." aria-label="Buscar productos" autocomplete="off" class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-outline">
@@ -87,7 +90,7 @@
       </div>
 
       <!-- Mobile Menu -->
-      <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant/40 bg-light-surface-container-lowest px-4 sm:px-6 py-4">
+      <div id="mobile-menu" class="hidden lg:hidden relative z-10 border-t border-light-outline-variant/40 px-4 sm:px-6 py-4">
         <nav aria-label="Navegación móvil" class="flex flex-col">
           <a href="#inicio" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Inicio</a>
           <a href="#favoritos" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Productos</a>
@@ -95,10 +98,11 @@
           <a href="#nosotros" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Nosotros</a>
           <a href="#comunidad" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5">Reseñas</a>
         </nav>
-        <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="mt-4 w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+        <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="btn-sheen mt-4 w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
           <span>Pedir Online en Alma Orders</span>
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
         </a>
+      </div>
       </div>
     </header>
 
@@ -129,7 +133,7 @@
             </p>
 
             <div class="flex flex-wrap items-center gap-4">
-              <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container hover:-translate-y-0.5 shadow-sm">
+              <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="btn-sheen inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-light-primary-container hover:-translate-y-0.5 shadow-sm">
                 <span>Pedir en Alma Orders</span>
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
               </a>
@@ -147,6 +151,34 @@
           <button type="button" data-slide="0" aria-label="Ver slide 1" aria-current="true" class="hero-dot w-2.5 h-2.5 rounded-full bg-light-primary transition-transform duration-state-change scale-110"></button>
           <button type="button" data-slide="1" aria-label="Ver slide 2" aria-current="false" class="hero-dot w-2.5 h-2.5 rounded-full border border-light-primary bg-light-surface-container-lowest/70 hover:bg-light-primary/40 transition-colors duration-state-change"></button>
           <button type="button" data-slide="2" aria-label="Ver slide 3" aria-current="false" class="hero-dot w-2.5 h-2.5 rounded-full border border-light-primary bg-light-surface-container-lowest/70 hover:bg-light-primary/40 transition-colors duration-state-change"></button>
+        </div>
+      </section>
+
+      <!-- Cinta de especialidades (marquee infinito) -->
+      <section aria-label="Especialidades de Mi Pastelerita" class="marquee-band border-y border-light-outline-variant/50 bg-light-surface-container-low py-4 overflow-hidden">
+        <div class="marquee-track flex w-max items-center">
+          <ul class="marquee-group flex items-center" role="list">
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Horneado fresco <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Café de especialidad <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Tortas artesanales <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Alfajores <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Facturas hojaldradas <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Budines <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Pan de masa madre <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Postres <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Masas secas <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+          </ul>
+          <ul class="marquee-group flex items-center" role="list" aria-hidden="true">
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Horneado fresco <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Café de especialidad <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Tortas artesanales <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Alfajores <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Facturas hojaldradas <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Budines <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Pan de masa madre <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Postres <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+            <li class="flex items-center gap-5 px-5 font-headline italic text-headline-md text-light-primary whitespace-nowrap">Masas secas <span class="material-symbols-outlined text-gold-accent text-title-lg" aria-hidden="true">auto_awesome</span></li>
+          </ul>
         </div>
       </section>
 
@@ -175,7 +207,7 @@
           <h2 class="flex-1 sm:flex-none font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center sm:shrink-0">
             Nuestros Favoritos
           </h2>
-          <button id="reset-filter-btn" type="button" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-sm shrink-0 hover:bg-light-primary-container transition-colors duration-state-change">
+          <button id="reset-filter-btn" type="button" class="btn-sheen inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-sm shrink-0 hover:bg-light-primary-container transition-colors duration-state-change">
             <span id="reset-filter-label">Ver Todo</span>
             <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
           </button>
@@ -189,7 +221,7 @@
           <span class="material-symbols-outlined text-display-md text-light-outline" aria-hidden="true">search_off</span>
           <p class="font-title text-title-lg text-light-on-surface mt-2 mb-1">No encontramos productos con ese filtro</p>
           <p class="font-body text-body-md text-light-on-surface-variant mb-5">Probá con otra búsqueda o mirá todo el catálogo.</p>
-          <button type="button" data-action="reset" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
+          <button type="button" data-action="reset" class="btn-sheen inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-sm hover:bg-light-primary-container transition-colors duration-state-change">
             <span>Ver Todo</span>
             <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
           </button>
@@ -198,7 +230,8 @@
 
       <!-- Special Offer Banner (se completa con la mejor oferta real del catálogo) -->
       <section id="oferta" class="hidden max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
-        <div class="rounded-xl bg-light-primary-container text-light-on-primary overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center relative shadow-md">
+        <div class="offer-frame">
+        <div class="rounded-[26px] bg-light-primary-container text-light-on-primary overflow-hidden grid grid-cols-1 md:grid-cols-12 items-center relative">
           <div class="md:col-span-6 p-8 lg:p-12 relative z-10">
             <span class="font-body text-title-md text-light-on-primary-container block mb-1">
               Oferta Especial
@@ -209,7 +242,7 @@
             <p id="offer-text" class="font-body text-body-lg text-light-on-primary-container mb-6">
               En Alma Orders
             </p>
-            <a id="offer-link" href="#favoritos" class="inline-flex items-center gap-2 rounded-full border border-light-on-primary-container/70 bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-lg hover:bg-light-secondary hover:border-light-secondary transition-colors duration-state-change">
+            <a id="offer-link" href="#favoritos" class="btn-sheen inline-flex items-center gap-2 rounded-full border border-light-on-primary-container/70 bg-light-primary text-light-on-primary px-6 py-2.5 font-label text-label-lg hover:bg-light-secondary hover:border-light-secondary transition-colors duration-state-change">
               <span>Ver Oferta</span>
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
             </a>
@@ -219,6 +252,7 @@
             <img id="offer-image" src="/images/hero-1.jpg" alt="Oferta especial de Mi Pastelerita" class="w-full h-full object-cover object-center">
             <div class="hidden md:block absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-light-primary-container to-transparent pointer-events-none"></div>
           </div>
+        </div>
         </div>
       </section>
 
@@ -253,7 +287,7 @@
                 <a href="https://wa.me/5493402487690" target="_blank" rel="noopener noreferrer" class="hover:text-light-primary transition-colors">+54 9 3402 48-7690 (WhatsApp)</a>
               </li>
             </ul>
-            <a href="https://www.instagram.com/mipastelerita.sr/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <a href="https://www.instagram.com/mipastelerita.sr/" target="_blank" rel="noopener noreferrer" class="btn-sheen inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
               <span>Conocer Más</span>
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
             </a>
@@ -325,7 +359,7 @@
             </div>
           </div>
 
-          <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" data-alma-launch class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 font-label text-label-lg hover:bg-light-primary-container transition-transform duration-state-change hover:-translate-y-0.5 shrink-0 shadow-sm">
+          <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" data-alma-launch class="btn-sheen inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 font-label text-label-lg hover:bg-light-primary-container transition-transform duration-state-change hover:-translate-y-0.5 shrink-0 shadow-sm">
             <span>Ir a Alma Orders</span>
             <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
           </a>

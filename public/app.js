@@ -81,6 +81,8 @@
     saveWishlist();
     updateWishlistCount();
     renderProducts();
+    const button = document.querySelector(`[data-wishlist="${CSS.escape(id)}"]`);
+    if (button) button.classList.add('just-popped');
   }
 
   /* ------------------------------------ Toast ------------------------------------ */
@@ -134,14 +136,14 @@
       : '';
 
     return `
-      <article class="group rounded-lg bg-light-surface-container-low border border-light-outline-variant/60 p-4 flex flex-col justify-between transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1.5 hover:shadow-lg" data-product-id="${escapeHtml(product.id)}">
+      <article class="product-card group rounded-lg bg-light-surface-container-low border border-light-outline-variant/60 p-4 flex flex-col justify-between transition-transform duration-hover-lift ease-hover-lift hover:-translate-y-1.5 hover:shadow-lg" data-product-id="${escapeHtml(product.id)}">
         <div>
-          <div class="relative rounded-md overflow-hidden bg-light-surface-container-lowest mb-4 aspect-square">
+          <div class="product-media relative rounded-md overflow-hidden bg-light-surface-container-lowest mb-4 aspect-square">
             <button type="button" class="wishlist-btn absolute top-2.5 right-2.5 z-10 w-8 h-8 rounded-full bg-light-surface-container-lowest/90 shadow-sm flex items-center justify-center hover:scale-110 transition-transform duration-state-change ${active ? 'text-light-error' : 'text-light-on-surface'}" data-wishlist="${escapeHtml(product.id)}" aria-pressed="${active}" aria-label="${active ? 'Quitar' : 'Guardar'} ${escapeHtml(product.name)} ${active ? 'de' : 'en'} favoritos">
               <span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' ${active ? 1 : 0};">favorite</span>
             </button>
             ${discount}
-            <img src="${escapeHtml(product.image)}" data-fallback="${escapeHtml(product.imageRemote || '')}" alt="${escapeHtml(product.name)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-hover-lift group-hover:scale-105">
+            <img src="${escapeHtml(product.image)}" data-fallback="${escapeHtml(product.imageRemote || '')}" alt="${escapeHtml(product.name)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 ease-hover-lift group-hover:scale-110">
           </div>
 
           <p class="font-mono text-mono-sm text-light-secondary mb-1.5">${escapeHtml(product.category)}</p>
@@ -402,6 +404,7 @@
   /* ------------------------------------ Header ------------------------------------ */
 
   function initHeader() {
+    const shell = $('#nav-shell');
     const menuBtn = $('#mobile-menu-btn');
     const menu = $('#mobile-menu');
     const menuIcon = $('#mobile-menu-icon');
@@ -423,6 +426,38 @@
       });
     }
 
+    // Barra de vidrio: sombra al hacer scroll y brillo que sigue al mouse.
+    if (shell) {
+      const onScroll = () => shell.classList.toggle('is-scrolled', window.scrollY > 8);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+      shell.addEventListener('pointermove', (event) => {
+        const rect = shell.getBoundingClientRect();
+        shell.style.setProperty('--glare-x', `${event.clientX - rect.left}px`);
+        shell.style.setProperty('--glare-y', `${event.clientY - rect.top}px`);
+      });
+    }
+
+    // Pastilla que se desliza detrás del link activo.
+    const nav = $('#primary-nav');
+    const pill = $('#nav-pill');
+    const syncNavPill = () => {
+      if (!nav || !pill) return;
+      const active = nav.querySelector('.nav-link.is-active');
+      if (!active || nav.offsetParent === null) {
+        pill.classList.remove('is-ready');
+        return;
+      }
+      pill.style.width = `${active.offsetWidth}px`;
+      pill.style.transform = `translate(${active.offsetLeft}px, -50%)`;
+      pill.classList.add('is-ready');
+    };
+    if (nav && pill) {
+      syncNavPill();
+      window.addEventListener('resize', syncNavPill);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncNavPill).catch(() => {});
+    }
+
     // Scrollspy: marca el link activo según la sección visible.
     const links = $$('[data-nav-link]');
     const sections = links
@@ -432,6 +467,7 @@
 
     const setActive = (id) => {
       links.forEach((link) => link.classList.toggle('is-active', link.getAttribute('data-nav-link') === id));
+      syncNavPill();
     };
 
     if ('IntersectionObserver' in window) {
