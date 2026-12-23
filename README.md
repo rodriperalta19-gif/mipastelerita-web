@@ -72,7 +72,10 @@ Los datos que no vienen de Alma Orders (teléfono, WhatsApp, Instagram, link de 
 
 ## Publicar cambios
 
-El repositorio está en GitHub (`rodriperalta19-gif/mipastelerita-web`) y conectado a Vercel. Cada `git push` a `main` vuelve a publicar el sitio solo.
+- Sitio publicado: https://mipastelerita-web.vercel.app
+- Repositorio: https://github.com/rodriperalta19-gif/mipastelerita-web
+
+El repositorio está conectado a Vercel. Cada `git push` a `main` vuelve a publicar el sitio solo.
 
 ```bash
 git add .
@@ -80,11 +83,8 @@ git commit -m "Describí el cambio"
 git push
 ```
 
-## Publicar en Vercel (referencia)
+## Vercel
 
-1. Entrá a [vercel.com](https://vercel.com) e iniciá sesión con GitHub.
-2. **Add New → Project** y elegí el repositorio `mipastelerita-web`.
-3. Vercel lee `vercel.json`: comando de build `npm run build`, salida `public`. Dejá el framework en **Other**.
-4. **Deploy**. Listo: cada push a `main` publica de nuevo.
+El proyecto en Vercel se llama `mipastelerita-web`. Vercel lee `vercel.json`: comando de build `npm run build`, salida `public`, framework **Other**. El dominio de producción es https://mipastelerita-web.vercel.app.
 
-Para conectar un dominio propio: **Settings → Domains → Add**, cargá el dominio y seguí las instrucciones de DNS que muestra Vercel.
+Para conectar un dominio propio: en Vercel, **Settings → Domains → Add**, cargá el dominio y seguí las instrucciones de DNS que muestra Vercel.
