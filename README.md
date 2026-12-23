@@ -32,6 +32,7 @@ public/
   images/             Logo, banner, heroes y fotos de los productos
   robots.txt          Permite indexar el sitio y apunta al sitemap
   sitemap.xml         Lista las direcciones del sitio (una sola página)
+  googleac9da7abffec2857.html  Archivo de verificación de Google Search Console (no borrar)
 src/app.css           Tailwind + estilos propios (fuente de public/styles.css)
 tailwind.config.js    Tokens del diseño original (colores, tipografías, radios, tiempos)
 scripts/
@@ -99,7 +100,7 @@ El sitio ya tiene lo que no depende de las cuentas de Google:
 
 Falta cargar dos datos que dependen de las cuentas de Google:
 
-- **Verificación de Search Console:** Google da un archivo HTML (`google....html`) o un código `<meta>`. Si es archivo, va en `public/`. Si es etiqueta, se descomenta la línea `google-site-verification` en el `<head>` y se pega el código.
+- **Verificación de Search Console:** se usa el archivo `public/googleac9da7abffec2857.html` (el mismo de la cuenta de Google de Rodri, sirve para todos los sitios). No borrarlo.
 - **Google Analytics:** se descomenta el bloque de `gtag.js` en el `<head>` y se reemplazan las dos veces `G-XXXXXXXXXX` por el ID real (`G-...`).
 
 Datos del negocio usados: Mi Pastelerita Bakery & Coffee, Av. Juan B. Alberdi 302, San Rafael, Mendoza; teléfono/WhatsApp +54 9 3402 48-7690; horarios según Alma Orders (martes a sábado 06:00–22:00, domingo 06:00–21:00, lunes cerrado); coordenadas -34.6274469, -68.3312025.
