@@ -1,17 +1,18 @@
 # Mi Pastelerita — sitio oficial
 
-Sitio web de **Mi Pastelerita Bakery & Coffee** (San Rafael, Mendoza). La página se armó a partir del diseño HTML original (Stitch) y muestra el catálogo real de la tienda en Alma Orders: fotos, precios, descuentos y enlaces de pedido.
+Sitio web de **Mi Pastelerita Bakery & Coffee** (San Rafael, Mendoza). La página se armó a partir del diseño HTML original (Stitch) y muestra el catálogo real de la tienda en Alma Orders: fotos, categorías, descuentos y enlaces de pedido. Los precios no se muestran en el sitio: se ven en Alma Orders al hacer el pedido.
 
 Tienda en Alma Orders: <https://almaorders.com.ar/tienda/mi-pastelerita>
 
 ## Qué incluye
 
-- **Landing completa**: aviso superior, navegación (con menú móvil), hero con carrusel de 3 imágenes, categorías, destacados, oferta, "Sobre Mi Pastelerita", reseñas/Instagram, bloque de Alma Orders y pie de página.
-- **Catálogo real**: los 38 productos se toman de la tienda pública de Alma Orders. Cada tarjeta muestra la foto, la categoría, la descripción, el precio actual (y el precio anterior si hay descuento) y el botón **Pedir en Alma Orders**, que abre la ficha del producto en `almaorders.com.ar/producto/<id>`.
+- **Landing completa**: aviso superior, navegación (con menú móvil), hero con carrusel de 3 imágenes, categorías, destacados, oferta, "Sobre Mi Pastelerita", reseñas/Instagram, mapa con la dirección, bloque de Alma Orders y pie de página.
+- **Catálogo real**: los 38 productos se toman de la tienda pública de Alma Orders. Cada tarjeta muestra la foto, la categoría, la descripción y el botón **Pedir en Alma Orders**, que abre la ficha del producto en `almaorders.com.ar/producto/<id>`. No se muestran precios.
+- **Ubicación**: mapa de Google con la dirección (Av. Juan B. Alberdi 302, San Rafael), horarios, WhatsApp y botón **Cómo llegar**.
 - **Categorías que filtran de verdad**: Tortas, Alfajores, Facturas, Budines, Panes, Café, Masas secas y Postres. Al tocar una, se filtra la grilla.
 - **Buscador** por nombre, categoría o descripción.
 - **Favoritos**: el corazón de cada tarjeta guarda el producto en el navegador (`localStorage`). El ícono del header muestra cuántos hay y filtra la grilla para ver solo favoritos.
-- **Oferta especial real**: el banner toma el producto con mayor descuento del catálogo (hoy: Apolo, 9% OFF).
+- **Oferta especial real**: el banner toma el producto con mayor descuento del catálogo (hoy: Apolo, 9% OFF), sin mostrar precios.
 - **Horario y estado en vivo**: "Abierto ahora / Cerrado" se calcula con el horario real de la tienda en Alma Orders (zona `America/Argentina/Mendoza`).
 - **Enlaces útiles**: pedido online, WhatsApp (`+54 9 3402 48-7690`), Google Maps para reseñas, Instagram (`@mipastelerita.sr`).
 

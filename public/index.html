@@ -59,6 +59,7 @@
           <a href="#alma-orders" data-nav-link="alma-orders" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Alma Orders</a>
           <a href="#nosotros" data-nav-link="nosotros" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Nosotros</a>
           <a href="#comunidad" data-nav-link="comunidad" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Reseñas</a>
+          <a href="#ubicacion" data-nav-link="ubicacion" class="nav-link font-label text-label-lg text-light-on-surface-variant transition-colors duration-state-change">Ubicación</a>
         </nav>
 
         <!-- Right Action Icons -->
@@ -96,7 +97,8 @@
           <a href="#favoritos" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Productos</a>
           <a href="#alma-orders" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Alma Orders</a>
           <a href="#nosotros" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Nosotros</a>
-          <a href="#comunidad" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5">Reseñas</a>
+          <a href="#comunidad" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5 border-b border-light-outline-variant/40">Reseñas</a>
+          <a href="#ubicacion" class="mobile-link font-label text-label-lg text-light-on-surface py-2.5">Ubicación</a>
         </nav>
         <a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="btn-sheen mt-4 w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
           <span>Pedir Online en Alma Orders</span>
@@ -342,6 +344,55 @@
         </div>
       </section>
 
+      <!-- Ubicación -->
+      <section id="ubicacion" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
+        <div class="flex items-center gap-3 sm:gap-6 mb-10">
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+          <h2 class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center shrink-0">
+            Dónde Estamos
+          </h2>
+          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-8 rounded-xl overflow-hidden border border-light-outline-variant/60 shadow-sm bg-light-surface-container-low relative min-h-[320px] sm:min-h-[400px]">
+            <iframe
+              title="Mapa de Mi Pastelerita Bakery &amp; Coffee en Av. Juan B. Alberdi 302, San Rafael"
+              src="https://www.google.com/maps?q=Mi+Pastelerita+Bakery+%26+Coffee%2C+Av.+Juan+B.+Alberdi+302%2C+San+Rafael%2C+Mendoza&amp;z=17&amp;hl=es&amp;output=embed"
+              class="absolute inset-0 w-full h-full border-0"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="lg:col-span-4 rounded-xl bg-light-surface-container-low border border-light-outline-variant/60 p-6 sm:p-8 flex flex-col gap-5">
+            <div>
+              <p class="font-mono text-mono-sm text-light-secondary mb-1.5">Ubicación</p>
+              <h3 class="font-headline text-headline-md text-light-on-surface mb-2">
+                Visitanos en San Rafael
+              </h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Av. Juan B. Alberdi 302, San Rafael, Mendoza
+              </p>
+            </div>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-surface-variant">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">schedule</span>
+                <span id="map-hours">Consultá los horarios de atención.</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">call</span>
+                <a href="https://wa.me/5493402487690" target="_blank" rel="noopener noreferrer" class="hover:text-light-primary transition-colors">+54 9 3402 48-7690 (WhatsApp)</a>
+              </li>
+            </ul>
+            <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="btn-sheen mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span>Cómo llegar</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <!-- Pedidos Online: Alma Orders -->
       <section id="alma-orders" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-16 reveal-on-scroll">
         <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-8 lg:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
@@ -406,6 +457,7 @@
               <li><a href="#favoritos" class="hover:text-light-on-primary transition-colors">Productos</a></li>
               <li><a href="#nosotros" class="hover:text-light-on-primary transition-colors">Nosotros</a></li>
               <li><a href="#comunidad" class="hover:text-light-on-primary transition-colors">Reseñas</a></li>
+              <li><a href="#ubicacion" class="hover:text-light-on-primary transition-colors">Ubicación</a></li>
             </ul>
           </div>
 
@@ -414,7 +466,7 @@
             <h4 class="font-title text-title-md font-bold text-light-on-primary mb-4">Pedidos y Envíos</h4>
             <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-primary/80">
               <li><a href="https://almaorders.com.ar/tienda/mi-pastelerita" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">Pedir en Alma Orders</a></li>
-              <li><a href="#favoritos" class="hover:text-light-on-primary transition-colors">Catálogo y precios</a></li>
+              <li><a href="#favoritos" class="hover:text-light-on-primary transition-colors">Catálogo de productos</a></li>
               <li><a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">Cómo llegar</a></li>
               <li><a href="https://www.instagram.com/mipastelerita.sr/" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">Instagram Oficial</a></li>
             </ul>

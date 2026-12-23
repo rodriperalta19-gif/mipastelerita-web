@@ -34,9 +34,6 @@
       .toLowerCase()
       .trim();
 
-  const priceFormatter = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'ARS', maximumFractionDigits: 0 });
-  const formatPrice = (value) => priceFormatter.format(Number(value) || 0);
-
   /* ---------------------------------- Favoritos ---------------------------------- */
 
   function loadWishlist() {
@@ -128,9 +125,6 @@
     const discount = product.discountPct > 0
       ? `<span class="absolute top-2.5 left-2.5 z-10 rounded-full bg-light-primary text-light-on-primary px-2.5 py-1 font-mono text-mono-sm">-${product.discountPct}%</span>`
       : '';
-    const oldPrice = product.originalPrice
-      ? `<span class="font-label text-label-sm text-light-outline line-through tabular-nums">${formatPrice(product.originalPrice)}</span>`
-      : '';
     const description = product.description
       ? `<p class="font-body text-body-md text-light-on-surface-variant line-clamp-2">${escapeHtml(product.description)}</p>`
       : '';
@@ -151,10 +145,6 @@
             ${escapeHtml(product.name)}
           </h3>
           ${description}
-          <div class="mt-3 flex flex-wrap items-baseline gap-x-2 gap-y-1">
-            <span class="font-title text-title-lg font-bold text-light-primary tabular-nums">${formatPrice(product.price)}</span>
-            ${oldPrice}
-          </div>
         </div>
 
         <footer class="pt-3">
@@ -210,7 +200,7 @@
         const group = state.catalog.groups.find((g) => g.id === state.group);
         text = `${group ? group.label : 'Categoría'}: ${list.length} ${list.length === 1 ? 'producto' : 'productos'}`;
       } else if (state.showAll) text = `${list.length} productos en el catálogo de Alma Orders`;
-      else text = `Mostrando ${list.length} destacados de ${products.length} productos · Precios actualizados de Alma Orders`;
+      else text = `Mostrando ${list.length} destacados de ${products.length} productos · Catálogo actualizado de Alma Orders`;
       status.textContent = text;
     }
 
@@ -256,7 +246,7 @@
     const image = $('#offer-image');
     if (discount) discount.textContent = `${offer.discountPct}% OFF`;
     if (text) {
-      text.textContent = `En ${offer.name} · Antes ${formatPrice(offer.originalPrice)} · Ahora ${formatPrice(offer.price)}`;
+      text.textContent = `En ${offer.name} · Pedilo con descuento en Alma Orders`;
     }
     if (link) {
       link.href = offer.productUrl;
@@ -340,6 +330,8 @@
       if (footerHours) footerHours.textContent = hoursText;
       const nosotrosHours = $('#nosotros-hours');
       if (nosotrosHours) nosotrosHours.textContent = hoursText;
+      const mapHours = $('#map-hours');
+      if (mapHours) mapHours.textContent = hoursText;
 
       const status = computeOpenStatus(schedule);
       const statusText = $('#open-status-text');
