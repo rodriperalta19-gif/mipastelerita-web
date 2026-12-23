@@ -345,6 +345,11 @@
 
         <p id="results-status" class="font-label text-label-sm text-light-on-surface-variant mb-8 text-center sm:text-left" aria-live="polite">Cargando catálogo…</p>
 
+        <p id="swipe-hint" class="swipe-hint" aria-hidden="true">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">swipe</span>
+          <span>Deslizá los productos hacia el costado</span>
+        </p>
+
         <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch"></div>
 
         <div id="products-empty" class="hidden rounded-lg border border-dashed border-light-outline-variant bg-light-surface-container-low p-10 text-center">
@@ -408,9 +413,9 @@
               En Mi Pastelerita Bakery &amp; Coffee creemos en la magia de lo recién horneado. Desde tortas y tartas artesanales hasta facturas hojaldradas, alfajores, budines y café de especialidad, cada creación está hecha con dedicación e ingredientes seleccionados en San Rafael, Mendoza.
             </p>
             <ul class="flex flex-col gap-1.5 font-body text-body-md text-light-on-surface-variant">
-              <li class="flex items-center gap-2">
-                <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">schedule</span>
-                <span id="nosotros-hours">Consultá los horarios de atención.</span>
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                <div id="nosotros-hours" class="hours-list flex-1">Consultá los horarios de atención.</div>
               </li>
               <li class="flex items-center gap-2">
                 <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">call</span>
@@ -428,11 +433,11 @@
       <!-- Comunidad: Reseñas de Google, Google Maps e Instagram -->
       <section id="comunidad" class="max-w-[1200px] mx-auto px-6 lg:px-page-margin pb-14 reveal-on-scroll">
         <div class="flex items-center gap-3 sm:gap-6 mb-10">
-          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
-          <h2 class="font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center shrink-0">
+          <div class="hidden sm:block h-px flex-1 bg-light-outline-variant/60"></div>
+          <h2 class="w-full sm:w-auto font-headline text-headline-md sm:text-headline-lg text-light-on-surface text-center sm:shrink-0">
             Reseñas de Nuestros Clientes
           </h2>
-          <div class="h-px flex-1 bg-light-outline-variant/60"></div>
+          <div class="hidden sm:block h-px flex-1 bg-light-outline-variant/60"></div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-5">
@@ -507,8 +512,8 @@
         </div>
 
         <p class="text-center font-label text-label-sm text-light-on-surface-variant mb-6">
-          Reseñas reales publicadas en Google ·
-          <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="underline decoration-light-secondary underline-offset-4 hover:text-light-primary transition-colors">Ver todas en Google Maps</a>
+          <span class="block">Reseñas reales publicadas en Google</span>
+          <a href="https://www.google.com/maps/place/Mi+Pastelerita+Bakery+%26+Coffee/@-34.6274425,-68.3337774,17z/data=!3m1!4b1!4m6!3m5!1s0x9679a900320cb28f:0xcf6fd202db23a7d9!8m2!3d-34.6274469!4d-68.3312025!16s%2Fg%2F11z8knv61b?entry=ttu" target="_blank" rel="noopener noreferrer" class="inline-block mt-1 underline decoration-light-secondary underline-offset-4 hover:text-light-primary transition-colors">Ver todas en Google Maps</a>
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -589,8 +594,8 @@
             </div>
             <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-surface-variant">
               <li class="flex items-start gap-2">
-                <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">schedule</span>
-                <span id="map-hours">Consultá los horarios de atención.</span>
+                <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                <div id="map-hours" class="hours-list flex-1">Consultá los horarios de atención.</div>
               </li>
               <li class="flex items-center gap-2">
                 <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">call</span>
@@ -631,9 +636,9 @@
               <span>¿Cuáles son los horarios de atención?</span>
               <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0 transition-transform duration-300 group-open:rotate-45" aria-hidden="true">add</span>
             </summary>
-            <p class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
-              <span id="faq-hours">Consultá los horarios actualizados en la sección Ubicación.</span>
-            </p>
+            <div id="faq-hours" class="px-5 pb-5 font-body text-body-md text-light-on-surface-variant">
+              Consultá los horarios actualizados en la sección Ubicación.
+            </div>
           </details>
 
           <details class="group rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70">
@@ -768,8 +773,8 @@
                 <a href="https://wa.me/5493402487690" target="_blank" rel="noopener noreferrer" class="hover:text-light-on-primary transition-colors">+54 9 3402 48-7690</a>
               </li>
               <li class="flex items-start gap-2">
-                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">schedule</span>
-                <span id="footer-hours">San Rafael, Mendoza</span>
+                <span class="material-symbols-outlined text-title-md shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                <div id="footer-hours" class="hours-list flex-1">San Rafael, Mendoza</div>
               </li>
               <li>
                 <span id="open-status" class="inline-flex items-center gap-2 rounded-full bg-light-on-primary/10 px-3 py-1 font-label text-label-sm text-light-on-primary">

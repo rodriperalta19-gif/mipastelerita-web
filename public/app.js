@@ -77,7 +77,7 @@
     }
     saveWishlist();
     updateWishlistCount();
-    renderProducts();
+    renderProducts({ keepScroll: true });
     const button = document.querySelector(`[data-wishlist="${CSS.escape(id)}"]`);
     if (button) button.classList.add('just-popped');
   }
@@ -163,7 +163,7 @@
     return state.wishlistOnly || state.group !== 'all' || state.query.trim().length > 0;
   }
 
-  function renderProducts() {
+  function renderProducts({ keepScroll = false } = {}) {
     const grid = $('#products-grid');
     const empty = $('#products-empty');
     const status = $('#results-status');
@@ -171,6 +171,7 @@
     if (!grid) return;
 
     if (!state.catalog) return;
+    const previousScroll = grid.scrollLeft;
 
     const products = state.catalog.products;
     const query = normalize(state.query);
@@ -191,6 +192,10 @@
     grid.innerHTML = list.map(productCard).join('');
     grid.classList.toggle('hidden', list.length === 0);
     if (empty) empty.classList.toggle('hidden', list.length !== 0);
+    grid.scrollLeft = keepScroll ? previousScroll : 0;
+    const swipeHint = $('#swipe-hint');
+    if (swipeHint) swipeHint.classList.toggle('is-on', list.length > 1);
+    updateProductCarousel();
 
     if (status) {
       let text;
@@ -215,6 +220,42 @@
     }
 
     if (resetLabel) resetLabel.textContent = filtering || !state.showAll ? 'Ver Todo' : 'Ver menos';
+  }
+
+  /* ---------------------- Carrusel de productos en el teléfono ---------------------- */
+
+  const CAROUSEL_MEDIA = window.matchMedia('(max-width: 639px)');
+  let carouselFrame = 0;
+
+  function updateProductCarousel() {
+    const grid = $('#products-grid');
+    if (!grid) return;
+    const cards = $$('article', grid);
+    if (!CAROUSEL_MEDIA.matches) {
+      cards.forEach((card) => {
+        card.style.removeProperty('--carousel-t');
+        card.classList.remove('is-centered');
+      });
+      return;
+    }
+    const gridRect = grid.getBoundingClientRect();
+    const center = gridRect.left + gridRect.width / 2;
+    cards.forEach((card) => {
+      const rect = card.getBoundingClientRect();
+      const width = Math.max(1, rect.width);
+      const distance = Math.abs(rect.left + width / 2 - center);
+      const t = Math.min(1, Math.max(0, (distance / width - 0.15) / 0.7));
+      card.style.setProperty('--carousel-t', t.toFixed(3));
+      card.classList.toggle('is-centered', t < 0.05);
+    });
+  }
+
+  function scheduleCarouselUpdate() {
+    if (carouselFrame) return;
+    carouselFrame = requestAnimationFrame(() => {
+      carouselFrame = 0;
+      updateProductCarousel();
+    });
   }
 
   function resetFilters({ showAll = true } = {}) {
@@ -262,6 +303,22 @@
   }
 
   /* ------------------------- Horarios y estado del local ------------------------- */
+
+  const DAY_LABELS = { lun: 'Lunes', mar: 'Martes', mie: 'Miércoles', jue: 'Jueves', vie: 'Viernes', sab: 'Sábado', dom: 'Domingo' };
+
+  function renderHours(container, schedule) {
+    if (!container) return;
+    container.innerHTML = ['lun', 'mar', 'mie', 'jue', 'vie', 'sab', 'dom']
+      .map((key) => {
+        const day = schedule[key];
+        if (!day) return '';
+        const hours = day.closed || !day.slots || !day.slots.length
+          ? 'Cerrado'
+          : day.slots.map((slot) => `${slot.open} a ${slot.close}`).join(' · ');
+        return `<div class="hours-row"><span class="hours-day">${DAY_LABELS[key]}</span><span class="hours-time">${escapeHtml(hours)}</span></div>`;
+      })
+      .join('');
+  }
 
   function toMinutes(time) {
     const [hours, minutes] = String(time || '0:0').split(':').map(Number);
@@ -319,21 +376,9 @@
 
     const schedule = store.schedule;
     if (schedule) {
-      const hoursText = ['lun', 'mar', 'mie', 'jue', 'vie', 'sab', 'dom']
-        .map((key) => {
-          const day = schedule[key];
-          if (!day || day.closed || !day.slots.length) return `${DAY_NAMES[key]}: cerrado`;
-          return `${DAY_NAMES[key]}: ${day.slots.map((slot) => `${slot.open} a ${slot.close}`).join(' y ')}`;
-        })
-        .join(' · ');
-      const footerHours = $('#footer-hours');
-      if (footerHours) footerHours.textContent = hoursText;
-      const nosotrosHours = $('#nosotros-hours');
-      if (nosotrosHours) nosotrosHours.textContent = hoursText;
-      const mapHours = $('#map-hours');
-      if (mapHours) mapHours.textContent = hoursText;
-      const faqHours = $('#faq-hours');
-      if (faqHours) faqHours.textContent = hoursText;
+      ['#footer-hours', '#nosotros-hours', '#map-hours', '#faq-hours'].forEach((selector) => {
+        renderHours($(selector), schedule);
+      });
 
       const status = computeOpenStatus(schedule);
       const statusText = $('#open-status-text');
@@ -687,6 +732,7 @@
           toggleWishlist(wish.getAttribute('data-wishlist'));
         }
       });
+      grid.addEventListener('scroll', scheduleCarouselUpdate, { passive: true });
     }
 
     const empty = $('#products-empty');
@@ -754,6 +800,8 @@
     observeReveals();
     updateWishlistCount();
     loadCatalog();
+    window.addEventListener('resize', scheduleCarouselUpdate);
+    if (CAROUSEL_MEDIA.addEventListener) CAROUSEL_MEDIA.addEventListener('change', scheduleCarouselUpdate);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

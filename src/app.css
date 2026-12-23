@@ -207,6 +207,90 @@ body {
   }
 }
 
+/* ---------------------------------- Horarios ---------------------------------- */
+
+/* Lista de horarios: un día por fila, día a la izquierda y hora a la derecha */
+.hours-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+}
+.hours-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(132, 116, 110, 0.2);
+  border-bottom-color: color-mix(in srgb, currentColor 18%, transparent);
+}
+.hours-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.hours-day {
+  white-space: nowrap;
+}
+.hours-time {
+  text-align: right;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+/* ---------------------------------- Productos: carrusel en el teléfono ---------------------------------- */
+
+/* Aviso de deslizar (solo teléfono y cuando hay productos) */
+.swipe-hint {
+  display: none;
+  margin-top: -20px;
+  margin-bottom: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Alata", sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  color: #006A61;
+}
+
+@media (max-width: 639px) {
+  .swipe-hint.is-on {
+    display: flex;
+  }
+
+  /* En el teléfono los productos se deslizan de costado, con imán en cada tarjeta */
+  #products-grid:not(.hidden) {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    margin-left: -24px;
+    margin-right: -24px;
+    padding: 8px 24px 18px;
+    scrollbar-width: none;
+  }
+  #products-grid::-webkit-scrollbar {
+    display: none;
+  }
+  #products-grid > article {
+    flex: 0 0 82%;
+    max-width: 82%;
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+    transform: translateY(calc(var(--carousel-t, 0) * 12px)) scale(calc(1 - var(--carousel-t, 0) * 0.055));
+    opacity: calc(1 - var(--carousel-t, 0) * 0.3);
+    transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), opacity 200ms ease, box-shadow 200ms ease;
+  }
+  #products-grid > article.is-centered {
+    box-shadow: 0 16px 34px -22px rgba(48, 17, 4, 0.5);
+  }
+}
+
 /* ---------------------------------- Oferta ---------------------------------- */
 
 /* Borde de luz animado (electric border effect) */
@@ -285,6 +369,11 @@ body {
     display: none;
   }
   .nav-pill {
+    transition: none;
+  }
+  #products-grid > article {
+    transform: none !important;
+    opacity: 1 !important;
     transition: none;
   }
 }
