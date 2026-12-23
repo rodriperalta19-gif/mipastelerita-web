@@ -98,9 +98,9 @@ El sitio ya tiene lo que no depende de las cuentas de Google:
 - `public/sitemap.xml` con la dirección oficial `https://www.mipastelerita.com.ar/`.
 - En `public/index.html`: dirección oficial (`canonical`), vista previa al compartir (`og:` con URL e imagen absolutas), datos del negocio para Google (`JSON-LD` con dirección, teléfono, horarios, coordenadas, Instagram y Alma Orders) y aviso de cookies en el pie.
 
-Falta cargar dos datos que dependen de las cuentas de Google:
+Cuentas de Google ya conectadas:
 
-- **Verificación de Search Console:** se usa el archivo `public/googleac9da7abffec2857.html` (el mismo de la cuenta de Google de Rodri, sirve para todos los sitios). No borrarlo.
-- **Google Analytics:** se descomenta el bloque de `gtag.js` en el `<head>` y se reemplazan las dos veces `G-XXXXXXXXXX` por el ID real (`G-...`).
+- **Verificación de Search Console:** archivo `public/googleac9da7abffec2857.html` (el mismo de la cuenta de Google de Rodri, sirve para todos los sitios). No borrarlo.
+- **Google Analytics:** código `gtag.js` activo en el `<head>` con el ID de medición `G-9XDV9ZHG94` (flujo web "Sitio mipastelerita", URL `https://www.mipastelerita.com.ar`). La propiedad también tiene el Google tag `GTM-M9D63SLM`, que no se instala aparte para no contar las visitas dos veces.
 
 Datos del negocio usados: Mi Pastelerita Bakery & Coffee, Av. Juan B. Alberdi 302, San Rafael, Mendoza; teléfono/WhatsApp +54 9 3402 48-7690; horarios según Alma Orders (martes a sábado 06:00–22:00, domingo 06:00–21:00, lunes cerrado); coordenadas -34.6274469, -68.3312025.
