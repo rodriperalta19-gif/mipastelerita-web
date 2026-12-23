@@ -14,6 +14,7 @@ Tienda en Alma Orders: <https://almaorders.com.ar/tienda/mi-pastelerita>
 - **Favoritos**: el corazón de cada tarjeta guarda el producto en el navegador (`localStorage`). El ícono del header muestra cuántos hay y filtra la grilla para ver solo favoritos.
 - **Productos en el teléfono**: en pantallas chicas (menos de 640 px) las tarjetas se deslizan de costado con imán en cada producto y un efecto de escala y opacidad al pasar. En pantallas grandes se mantiene la grilla de 2 o 4 columnas.
 - **Horarios ordenados**: en "Nosotros", "Ubicación", la pregunta de horarios y el pie de página, los horarios se muestran como filas (día a la izquierda, hora a la derecha).
+- **Nuestra historia**: bloque dentro de "Sobre Mi Pastelerita" con el relato del dueño (el domingo de lluvia, los mates, el pancito del kiosco, el nombre por Noa y los primeros productos).
 - **Oferta especial real**: el banner toma el producto con mayor descuento del catálogo (hoy: Apolo, 9% OFF), sin mostrar precios.
 - **Horario y estado en vivo**: "Abierto ahora / Cerrado" se calcula con el horario real de la tienda en Alma Orders (zona `America/Argentina/Mendoza`).
 - **Enlaces útiles**: pedido online, WhatsApp (`+54 9 3402 48-7690`), Google Maps para reseñas, Instagram (`@mipastelerita.sr`).
