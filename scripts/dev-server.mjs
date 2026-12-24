@@ -29,6 +29,7 @@ const MIME = {
   '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
+  '.mp4': 'video/mp4',
   '.woff2': 'font/woff2',
 };
 
@@ -79,6 +80,27 @@ const server = http.createServer(async (req, res) => {
     res.statusCode = 200;
     res.setHeader('Content-Type', MIME[path.extname(filePath).toLowerCase()] || 'application/octet-stream');
     res.setHeader('Cache-Control', 'no-store');
+
+    // Rango de bytes: necesario para que el video se pueda adelantar o retroceder.
+    const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+    if (range && (range[1] || range[2])) {
+      const total = data.length;
+      let start = range[1] ? Number(range[1]) : total - Number(range[2]);
+      let end = range[1] && range[2] ? Number(range[2]) : total - 1;
+      start = Math.max(0, start);
+      end = Math.min(total - 1, end);
+      if (start > end) {
+        res.statusCode = 416;
+        res.setHeader('Content-Range', `bytes */${total}`);
+        return res.end();
+      }
+      res.statusCode = 206;
+      res.setHeader('Accept-Ranges', 'bytes');
+      res.setHeader('Content-Range', `bytes ${start}-${end}/${total}`);
+      res.setHeader('Content-Length', end - start + 1);
+      return res.end(data.subarray(start, end + 1));
+    }
+    res.setHeader('Accept-Ranges', 'bytes');
     res.end(data);
   } catch (error) {
     console.error('[server] Error:', error);
